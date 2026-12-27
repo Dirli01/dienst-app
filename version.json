@@ -1,10 +1,17 @@
 {
- "nummer": 12,
- "name": "0.12",
- "neu": "• Die App prüft jetzt, ob Geocon wirklich den richtigen Tag anzeigt, bevor sie damit rechnet.\n• Sie schließt jeden geöffneten Tag sofort wieder. Der Schreibschutz bleibt dabei an, es wird also nichts verändert.\n• Zeigt Geocon etwas Unbekanntes, rät die App nicht, sondern bittet dich, den Tag selbst anzusehen.",
- "datei": "dienst-app-0.12.apk",
- "sha256": "d6cb223802772dbf56279d4d8301861a16d5e78a3da6a39ef869d06e4df30eaa",
+ "nummer": 13,
+ "name": "0.13",
+ "neu": "• Fehler aus 0.12 behoben: Die App vergleicht deine Überstunden wieder mit denen, die schon in Geocon stehen, statt dich jeden Tag selbst nachsehen zu lassen.",
+ "datei": "dienst-app-0.13.apk",
+ "sha256": "eaba26d1b692fad55c61a1aecfb59eaf45dc1c10faa0c5d17fe45728769dcdba",
  "verlauf": [
+  {
+   "nummer": 13,
+   "name": "0.13",
+   "punkte": [
+    "Fehler aus 0.12 behoben: Die App vergleicht deine Überstunden wieder mit denen, die schon in Geocon stehen, statt dich jeden Tag selbst nachsehen zu lassen."
+   ]
+  },
   {
    "nummer": 12,
    "name": "0.12",
