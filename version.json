@@ -1,7 +1,47 @@
 {
- "nummer": 4,
- "name": "0.4",
- "neu": "Probelauf: Die App zeigt, was sie eintragen würde. Gespeichert wird weiterhin nichts.",
- "datei": "dienst-app-0.4.apk",
- "sha256": "ccfe8e55f18ac0c54175328a500fc3a00569df60f493a4a546ecb7810a1aeecc"
+ "nummer": 5,
+ "name": "0.5",
+ "neu": "• Vor jedem Update siehst du, was sich ändert.\n• Nach dem Update zeigt die App die Neuerungen einmal an. Unten kannst du sie jederzeit nachlesen.",
+ "datei": "dienst-app-0.5.apk",
+ "sha256": "a9a7a14aebd7768207cf804c68d00b45909d83352f66f785ef2e8dd3541e6d10",
+ "verlauf": [
+  {
+   "nummer": 5,
+   "name": "0.5",
+   "punkte": [
+    "Vor jedem Update siehst du, was sich ändert.",
+    "Nach dem Update zeigt die App die Neuerungen einmal an. Unten kannst du sie jederzeit nachlesen."
+   ]
+  },
+  {
+   "nummer": 4,
+   "name": "0.4",
+   "punkte": [
+    "Probelauf: Die App zeigt für jeden Dienst, was sie bei Umkleide, Pause, Überstunden und fehlenden Schichten eintragen würde.",
+    "Sie sagt auch, was schon passt und was du selbst prüfen solltest.",
+    "Gespeichert wird weiterhin nichts."
+   ]
+  },
+  {
+   "nummer": 3,
+   "name": "0.3",
+   "punkte": [
+    "Die App findet neue Versionen selbst."
+   ]
+  },
+  {
+   "nummer": 2,
+   "name": "0.2",
+   "punkte": [
+    "TAZE wird langsamer und nur an Diensttagen abgefragt, damit die Seiten zuverlässiger laden."
+   ]
+  },
+  {
+   "nummer": 1,
+   "name": "0.1",
+   "punkte": [
+    "Erste Version: Die App zeigt deine Dienste aus Geocon und TAZE."
+   ]
+  }
+ ]
 }
