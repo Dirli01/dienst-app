@@ -1,10 +1,21 @@
 {
- "nummer": 13,
- "name": "0.13",
- "neu": "• Fehler aus 0.12 behoben: Die App vergleicht deine Überstunden wieder mit denen, die schon in Geocon stehen, statt dich jeden Tag selbst nachsehen zu lassen.",
- "datei": "dienst-app-0.13.apk",
- "sha256": "eaba26d1b692fad55c61a1aecfb59eaf45dc1c10faa0c5d17fe45728769dcdba",
+ "nummer": 14,
+ "name": "0.14",
+ "neu": "• Die App kann jetzt Umkleidezeiten in TAZE speichern. Ging ein Einsatz länger, passt sie auch das Schichtende an. Sie zeigt dir vorher alles und speichert erst, wenn du zustimmst. In Geocon speichert sie nichts.\n• Du kannst einzelne Tage auslassen, zum Beispiel wenn ein Einsatz nicht stimmt, weil die Ummeldung am Funk vergessen wurde.\n• Neu ist eine kurze Einführung. Du findest sie unten unter „So funktioniert die App“.\n• Ist eine Schicht in TAZE schon gesperrt, sagt die App jetzt, dass sie den Tag nicht prüfen konnte.\n• Die App erinnert dich 7 und 12 Tage nach dem letzten Lauf, bevor TAZE Tage sperrt. Android fragt dafür einmal, ob sie dir Benachrichtigungen schicken darf.",
+ "datei": "dienst-app-0.14.apk",
+ "sha256": "ef19c41cfa14fc26da77d2e55cf887e3b2c6bdb0064510bb11cfa6bc82956319",
  "verlauf": [
+  {
+   "nummer": 14,
+   "name": "0.14",
+   "punkte": [
+    "Die App kann jetzt Umkleidezeiten in TAZE speichern. Ging ein Einsatz länger, passt sie auch das Schichtende an. Sie zeigt dir vorher alles und speichert erst, wenn du zustimmst. In Geocon speichert sie nichts.",
+    "Du kannst einzelne Tage auslassen, zum Beispiel wenn ein Einsatz nicht stimmt, weil die Ummeldung am Funk vergessen wurde.",
+    "Neu ist eine kurze Einführung. Du findest sie unten unter „So funktioniert die App“.",
+    "Ist eine Schicht in TAZE schon gesperrt, sagt die App jetzt, dass sie den Tag nicht prüfen konnte.",
+    "Die App erinnert dich 7 und 12 Tage nach dem letzten Lauf, bevor TAZE Tage sperrt. Android fragt dafür einmal, ob sie dir Benachrichtigungen schicken darf."
+   ]
+  },
   {
    "nummer": 13,
    "name": "0.13",
