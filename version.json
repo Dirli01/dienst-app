@@ -1,10 +1,17 @@
 {
- "nummer": 6,
- "name": "0.6",
- "neu": "• Ganz unten kannst du jetzt Vorschläge machen und Fehler melden.\n• Bei einem Fehler hängt die App den technischen Bericht selbst an. Deine Zugangsdaten und Dienste stehen nicht darin.\n• Du siehst alles, bevor du es verschickst, und wählst selbst, worüber du es sendest.",
- "datei": "dienst-app-0.6.apk",
- "sha256": "e23e24e4e291c9b073a06f079bb15b6e4a64a4225aea50ffc7438b233f594e76",
+ "nummer": 7,
+ "name": "0.7",
+ "neu": "• Bei Vorschlägen und Fehlern steht jetzt dabei, wohin damit: per WhatsApp an Dirli.",
+ "datei": "dienst-app-0.7.apk",
+ "sha256": "193514d2110ac8f3320cc4732a749c1b0098ea9cbae154799ac5ffecb6abb86a",
  "verlauf": [
+  {
+   "nummer": 7,
+   "name": "0.7",
+   "punkte": [
+    "Bei Vorschlägen und Fehlern steht jetzt dabei, wohin damit: per WhatsApp an Dirli."
+   ]
+  },
   {
    "nummer": 6,
    "name": "0.6",
