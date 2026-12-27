@@ -1,10 +1,18 @@
 {
- "nummer": 9,
- "name": "0.9",
- "neu": "• Das Holen der Dienste geht schneller, weil die Pausen zwischen den TAZE-Tagen wegfallen.",
- "datei": "dienst-app-0.9.apk",
- "sha256": "1247cce22221d525268b9b5a645e6d2e78ef8b8d0780472d1f928e1f7da48227",
+ "nummer": 10,
+ "name": "0.10",
+ "neu": "• Freie Tage melden nicht mehr fälschlich, dass die Uhrzeit unlesbar ist.\n• Die App erkennt Überstunden, die schon in Geocon stehen, und schlägt sie nicht noch einmal vor. Dafür öffnet sie einzelne Tage nur zum Lesen.",
+ "datei": "dienst-app-0.10.apk",
+ "sha256": "23e131f2535c6ac851ccbbaf149363fcf6a7fe2c9919cec2cff8c2081b8df624",
  "verlauf": [
+  {
+   "nummer": 10,
+   "name": "0.10",
+   "punkte": [
+    "Freie Tage melden nicht mehr fälschlich, dass die Uhrzeit unlesbar ist.",
+    "Die App erkennt Überstunden, die schon in Geocon stehen, und schlägt sie nicht noch einmal vor. Dafür öffnet sie einzelne Tage nur zum Lesen."
+   ]
+  },
   {
    "nummer": 9,
    "name": "0.9",
