@@ -1,10 +1,17 @@
 {
- "nummer": 8,
- "name": "0.8",
- "neu": "• Der Bericht enthält jetzt auch den Probelauf mit den Diensten und Uhrzeiten auffälliger Tage. Einsatznummern stehen nicht darin.\n• Willst du deine Dienste nicht mitschicken, nimm vor dem Senden den Haken bei „Probelauf mitschicken“ weg.",
- "datei": "dienst-app-0.8.apk",
- "sha256": "fff9b0d6fd589615062d0c88f6518c7ada8088aa62fac47cf3c12dd6b54a2b0c",
+ "nummer": 9,
+ "name": "0.9",
+ "neu": "• Das Holen der Dienste geht schneller, weil die Pausen zwischen den TAZE-Tagen wegfallen.",
+ "datei": "dienst-app-0.9.apk",
+ "sha256": "1247cce22221d525268b9b5a645e6d2e78ef8b8d0780472d1f928e1f7da48227",
  "verlauf": [
+  {
+   "nummer": 9,
+   "name": "0.9",
+   "punkte": [
+    "Das Holen der Dienste geht schneller, weil die Pausen zwischen den TAZE-Tagen wegfallen."
+   ]
+  },
   {
    "nummer": 8,
    "name": "0.8",
