@@ -1,7 +1,7 @@
 {
- "nummer": 3,
- "name": "0.3",
- "neu": "Die App findet neue Versionen jetzt selbst.",
- "datei": "dienst-app-0.3.apk",
- "sha256": "25103949c1d82d0d7ff257f594290f8bc7f56cb14a1853a99647ef51302b7ce7"
+ "nummer": 4,
+ "name": "0.4",
+ "neu": "Probelauf: Die App zeigt, was sie eintragen würde. Gespeichert wird weiterhin nichts.",
+ "datei": "dienst-app-0.4.apk",
+ "sha256": "ccfe8e55f18ac0c54175328a500fc3a00569df60f493a4a546ecb7810a1aeecc"
 }
