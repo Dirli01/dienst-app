@@ -1,10 +1,19 @@
 {
- "nummer": 10,
- "name": "0.10",
- "neu": "• Freie Tage melden nicht mehr fälschlich, dass die Uhrzeit unlesbar ist.\n• Die App erkennt Überstunden, die schon in Geocon stehen, und schlägt sie nicht noch einmal vor. Dafür öffnet sie einzelne Tage nur zum Lesen.",
- "datei": "dienst-app-0.10.apk",
- "sha256": "23e131f2535c6ac851ccbbaf149363fcf6a7fe2c9919cec2cff8c2081b8df624",
+ "nummer": 11,
+ "name": "0.11",
+ "neu": "• Beim Lesen in Geocon drückt die App nicht mehr auf „Close“, weil dieser Knopf dort speichert.\n• Zusätzlich sperrt sie beim Lesen von Tagen jede Anfrage an Geocon, die nach Ändern aussieht.\n• Der technische Bericht ist wieder kürzer.",
+ "datei": "dienst-app-0.11.apk",
+ "sha256": "a753df8e3ec419e813318cf87d6f421063f294ed768347f23e945a72088a139c",
  "verlauf": [
+  {
+   "nummer": 11,
+   "name": "0.11",
+   "punkte": [
+    "Beim Lesen in Geocon drückt die App nicht mehr auf „Close“, weil dieser Knopf dort speichert.",
+    "Zusätzlich sperrt sie beim Lesen von Tagen jede Anfrage an Geocon, die nach Ändern aussieht.",
+    "Der technische Bericht ist wieder kürzer."
+   ]
+  },
   {
    "nummer": 10,
    "name": "0.10",
