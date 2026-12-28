@@ -2,6 +2,16 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.24 (28.12.2026)
+
+- Wichtiger Fehler behoben: War TAZE sehr langsam, meldete die App vorhandene Schichten als fehlend und wollte sie neu anlegen. Bitte lege mit einer älteren Version keine Schichten an.
+- Eine Schicht gilt jetzt nur noch als fehlend, wenn TAZE das für genau diesen Tag bestätigt hat. Sonst schlägt die App nichts vor. Direkt vor dem Anlegen prüft sie das noch einmal.
+- Nimmt TAZE vorübergehend keine Anfragen mehr an, hört die App sofort auf und sagt dir, wie lange du warten sollst.
+- Der technische Bericht zeigt jetzt, wie schnell TAZE geantwortet hat und was dabei schiefging. Auch der Verbindungsstatus erkennt ein langsames TAZE besser.
+
+Datei: [dienst-app-0.24.apk](dienst-app-0.24.apk), interne Nummer 24  
+SHA-256: `247011c67a71d6fac58e70847b74de2763117cbee864d35c6c93404e4b09367e`
+
 ## 0.23 (28.12.2026)
 
 - Fehler behoben: Manchmal brach Geocon beim Zurückblättern in den Vormonat ab, und es gab keinen Probelauf. Die App wartet jetzt, bis der Monat vollständig geladen ist.
