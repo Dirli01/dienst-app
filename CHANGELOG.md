@@ -2,14 +2,6 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
-## 0.25 (28.12.2026)
-
-- TAZE geht beim zweiten Lauf deutlich schneller: Die App fragt alle Tage auf einmal ab und öffnet nur noch neue und geänderte Tage. Kommt später ein Einsatz dazu, merkt sie das und liest den Tag neu.
-- Das entlastet auch TAZE, weil die App viel weniger Seiten lädt. Beim ersten Lauf nach dem Update öffnet sie noch einmal alle Tage.
-
-Datei: [dienst-app-0.25.apk](dienst-app-0.25.apk), interne Nummer 25  
-SHA-256: `edd7c9ea075daf24907bd8e355f7811a7cc6cfa61479fe848779a036f09ce23e`
-
 ## 0.24 (28.12.2026)
 
 - Wichtiger Fehler behoben: War TAZE sehr langsam, meldete die App vorhandene Schichten als fehlend und wollte sie neu anlegen. Bitte lege mit einer älteren Version keine Schichten an.
