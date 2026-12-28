@@ -1,13 +1,29 @@
 {
- "nummer": 14,
- "name": "0.14",
- "neu": "• Die App kann jetzt Umkleidezeiten in TAZE speichern. Ging ein Einsatz länger, passt sie auch das Schichtende an. Sie zeigt dir vorher alles und speichert erst, wenn du zustimmst. In Geocon speichert sie nichts.\n• Du kannst einzelne Tage auslassen, zum Beispiel wenn ein Einsatz nicht stimmt, weil die Ummeldung am Funk vergessen wurde.\n• Neu ist eine kurze Einführung. Du findest sie unten unter „So funktioniert die App“.\n• Ist eine Schicht in TAZE schon gesperrt, sagt die App jetzt, dass sie den Tag nicht prüfen konnte.\n• Die App erinnert dich 7 und 12 Tage nach dem letzten Lauf, bevor TAZE Tage sperrt. Android fragt dafür einmal, ob sie dir Benachrichtigungen schicken darf.",
- "datei": "dienst-app-0.14.apk",
- "sha256": "ef19c41cfa14fc26da77d2e55cf887e3b2c6bdb0064510bb11cfa6bc82956319",
+ "nummer": 15,
+ "name": "0.15",
+ "neu": "• Die Liste ist übersichtlicher: Oben unter „Zu bearbeiten“ stehen aufgeklappt die Tage, an denen etwas nicht stimmt. Alle anderen stehen zugeklappt darunter, auch solche, für die es noch zu früh ist. Tippe auf einen Tag, um ihn auf- oder zuzuklappen.\n• Die älteren Dienste aus Geocon sind als ganze Liste zugeklappt. Tippe auf die Überschrift, um sie zu sehen.\n• Neu sind Einstellungen. Unter „Erweiterte Einstellungen“ legst du fest, wie lange nach Dienstende die App wartet, bis sie einen Tag auswertet. Standard bleiben 24 Stunden. Das Fragezeichen daneben erklärt die Einstellung.\n• Die App hat jetzt ein dunkles Design. Sie richtet sich nach deinem Handy. In den Einstellungen kannst du auch fest „Hell“ oder „Dunkel“ wählen.\n• Erinnerungen kannst du in den Einstellungen ein- und ausschalten. Unter „Erinnerungen anpassen“ kannst du sie ändern, löschen und eigene hinzufügen. Standard bleiben 7 und 12 Tage nach dem letzten Lauf.\n• Du kannst die Webseiten von Geocon und TAZE während des Laufs ausblenden. Über ihnen steht weiterhin, was die App gerade macht.\n• Deine Zugangsdaten stehen jetzt in den Einstellungen. Fehlen sie noch, sagt dir die App das, wenn du auf „Dienste holen“ tippst.\n• Die Einführung besteht jetzt aus kurzen Schritten. Du kannst vor- und zurückblättern oder sie überspringen. Am Ende führt sie dich zum Mitmachen zu den Einstellungen, zu deinen Zugangsdaten und zu „Dienste holen“. Über „Einführung ansehen“ öffnest du sie jederzeit wieder.",
+ "datei": "dienst-app-0.15.apk",
+ "sha256": "c9e664a2c28489d9a802c86791a341fe15e509d858426d0ce4f02505b71a9f53",
  "verlauf": [
+  {
+   "nummer": 15,
+   "name": "0.15",
+   "datum": "2026-12-28",
+   "punkte": [
+    "Die Liste ist übersichtlicher: Oben unter „Zu bearbeiten“ stehen aufgeklappt die Tage, an denen etwas nicht stimmt. Alle anderen stehen zugeklappt darunter, auch solche, für die es noch zu früh ist. Tippe auf einen Tag, um ihn auf- oder zuzuklappen.",
+    "Die älteren Dienste aus Geocon sind als ganze Liste zugeklappt. Tippe auf die Überschrift, um sie zu sehen.",
+    "Neu sind Einstellungen. Unter „Erweiterte Einstellungen“ legst du fest, wie lange nach Dienstende die App wartet, bis sie einen Tag auswertet. Standard bleiben 24 Stunden. Das Fragezeichen daneben erklärt die Einstellung.",
+    "Die App hat jetzt ein dunkles Design. Sie richtet sich nach deinem Handy. In den Einstellungen kannst du auch fest „Hell“ oder „Dunkel“ wählen.",
+    "Erinnerungen kannst du in den Einstellungen ein- und ausschalten. Unter „Erinnerungen anpassen“ kannst du sie ändern, löschen und eigene hinzufügen. Standard bleiben 7 und 12 Tage nach dem letzten Lauf.",
+    "Du kannst die Webseiten von Geocon und TAZE während des Laufs ausblenden. Über ihnen steht weiterhin, was die App gerade macht.",
+    "Deine Zugangsdaten stehen jetzt in den Einstellungen. Fehlen sie noch, sagt dir die App das, wenn du auf „Dienste holen“ tippst.",
+    "Die Einführung besteht jetzt aus kurzen Schritten. Du kannst vor- und zurückblättern oder sie überspringen. Am Ende führt sie dich zum Mitmachen zu den Einstellungen, zu deinen Zugangsdaten und zu „Dienste holen“. Über „Einführung ansehen“ öffnest du sie jederzeit wieder."
+   ]
+  },
   {
    "nummer": 14,
    "name": "0.14",
+   "datum": "2026-12-27",
    "punkte": [
     "Die App kann jetzt Umkleidezeiten in TAZE speichern. Ging ein Einsatz länger, passt sie auch das Schichtende an. Sie zeigt dir vorher alles und speichert erst, wenn du zustimmst. In Geocon speichert sie nichts.",
     "Du kannst einzelne Tage auslassen, zum Beispiel wenn ein Einsatz nicht stimmt, weil die Ummeldung am Funk vergessen wurde.",
@@ -19,6 +35,7 @@
   {
    "nummer": 13,
    "name": "0.13",
+   "datum": "2026-12-27",
    "punkte": [
     "Fehler aus 0.12 behoben: Die App vergleicht deine Überstunden wieder mit denen, die schon in Geocon stehen, statt dich jeden Tag selbst nachsehen zu lassen."
    ]
@@ -26,6 +43,7 @@
   {
    "nummer": 12,
    "name": "0.12",
+   "datum": "2026-12-27",
    "punkte": [
     "Die App prüft jetzt, ob Geocon wirklich den richtigen Tag anzeigt, bevor sie damit rechnet.",
     "Sie schließt jeden geöffneten Tag sofort wieder. Der Schreibschutz bleibt dabei an, es wird also nichts verändert.",
@@ -35,6 +53,7 @@
   {
    "nummer": 11,
    "name": "0.11",
+   "datum": "2026-12-27",
    "punkte": [
     "Beim Lesen von Tagen in Geocon sperrt die App jede Anfrage, die nach Ändern aussieht.",
     "Der technische Bericht ist wieder kürzer."
@@ -43,6 +62,7 @@
   {
    "nummer": 10,
    "name": "0.10",
+   "datum": "2026-12-27",
    "punkte": [
     "Freie Tage melden nicht mehr fälschlich, dass die Uhrzeit unlesbar ist.",
     "Die App erkennt Überstunden, die schon in Geocon stehen, und schlägt sie nicht noch einmal vor. Dafür öffnet sie einzelne Tage nur zum Lesen."
@@ -51,6 +71,7 @@
   {
    "nummer": 9,
    "name": "0.9",
+   "datum": "2026-12-27",
    "punkte": [
     "Das Holen der Dienste geht schneller, weil die Pausen zwischen den TAZE-Tagen wegfallen."
    ]
@@ -58,6 +79,7 @@
   {
    "nummer": 8,
    "name": "0.8",
+   "datum": "2026-12-27",
    "punkte": [
     "Der Bericht enthält jetzt auch den Probelauf mit den Diensten und Uhrzeiten auffälliger Tage. Einsatznummern stehen nicht darin.",
     "Willst du deine Dienste nicht mitschicken, nimm vor dem Senden den Haken bei „Probelauf mitschicken“ weg."
@@ -66,6 +88,7 @@
   {
    "nummer": 7,
    "name": "0.7",
+   "datum": "2026-12-27",
    "punkte": [
     "Bei Vorschlägen und Fehlern steht jetzt dabei, wohin damit: per WhatsApp an Dirli."
    ]
@@ -73,6 +96,7 @@
   {
    "nummer": 6,
    "name": "0.6",
+   "datum": "2026-12-27",
    "punkte": [
     "Ganz unten kannst du jetzt Vorschläge machen und Fehler melden.",
     "Bei einem Fehler hängt die App den technischen Bericht selbst an. Deine Zugangsdaten und Dienste stehen nicht darin.",
@@ -82,6 +106,7 @@
   {
    "nummer": 5,
    "name": "0.5",
+   "datum": "2026-12-27",
    "punkte": [
     "Vor jedem Update siehst du, was sich ändert.",
     "Nach dem Update zeigt die App die Neuerungen einmal an. Unten kannst du sie jederzeit nachlesen."
@@ -90,6 +115,7 @@
   {
    "nummer": 4,
    "name": "0.4",
+   "datum": "2026-12-27",
    "punkte": [
     "Probelauf: Die App zeigt für jeden Dienst, was sie bei Umkleide, Pause, Überstunden und fehlenden Schichten eintragen würde.",
     "Sie sagt auch, was schon passt und was du selbst prüfen solltest.",
@@ -99,6 +125,7 @@
   {
    "nummer": 3,
    "name": "0.3",
+   "datum": "2026-12-27",
    "punkte": [
     "Die App findet neue Versionen selbst."
    ]
@@ -106,6 +133,7 @@
   {
    "nummer": 2,
    "name": "0.2",
+   "datum": "2026-12-27",
    "punkte": [
     "TAZE wird langsamer und nur an Diensttagen abgefragt, damit die Seiten zuverlässiger laden."
    ]
@@ -113,6 +141,7 @@
   {
    "nummer": 1,
    "name": "0.1",
+   "datum": "2026-12-27",
    "punkte": [
     "Erste Version: Die App zeigt deine Dienste aus Geocon und TAZE."
    ]

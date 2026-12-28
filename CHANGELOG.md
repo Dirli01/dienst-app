@@ -2,6 +2,20 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.15 (28.12.2026)
+
+- Die Liste ist übersichtlicher: Oben unter „Zu bearbeiten“ stehen aufgeklappt die Tage, an denen etwas nicht stimmt. Alle anderen stehen zugeklappt darunter, auch solche, für die es noch zu früh ist. Tippe auf einen Tag, um ihn auf- oder zuzuklappen.
+- Die älteren Dienste aus Geocon sind als ganze Liste zugeklappt. Tippe auf die Überschrift, um sie zu sehen.
+- Neu sind Einstellungen. Unter „Erweiterte Einstellungen“ legst du fest, wie lange nach Dienstende die App wartet, bis sie einen Tag auswertet. Standard bleiben 24 Stunden. Das Fragezeichen daneben erklärt die Einstellung.
+- Die App hat jetzt ein dunkles Design. Sie richtet sich nach deinem Handy. In den Einstellungen kannst du auch fest „Hell“ oder „Dunkel“ wählen.
+- Erinnerungen kannst du in den Einstellungen ein- und ausschalten. Unter „Erinnerungen anpassen“ kannst du sie ändern, löschen und eigene hinzufügen. Standard bleiben 7 und 12 Tage nach dem letzten Lauf.
+- Du kannst die Webseiten von Geocon und TAZE während des Laufs ausblenden. Über ihnen steht weiterhin, was die App gerade macht.
+- Deine Zugangsdaten stehen jetzt in den Einstellungen. Fehlen sie noch, sagt dir die App das, wenn du auf „Dienste holen“ tippst.
+- Die Einführung besteht jetzt aus kurzen Schritten. Du kannst vor- und zurückblättern oder sie überspringen. Am Ende führt sie dich zum Mitmachen zu den Einstellungen, zu deinen Zugangsdaten und zu „Dienste holen“. Über „Einführung ansehen“ öffnest du sie jederzeit wieder.
+
+Datei: [dienst-app-0.15.apk](dienst-app-0.15.apk), interne Nummer 15  
+SHA-256: `c9e664a2c28489d9a802c86791a341fe15e509d858426d0ce4f02505b71a9f53`
+
 ## 0.14 (27.12.2026)
 
 - Die App kann jetzt Umkleidezeiten in TAZE speichern. Ging ein Einsatz länger, passt sie auch das Schichtende an. Sie zeigt dir vorher alles und speichert erst, wenn du zustimmst. In Geocon speichert sie nichts.

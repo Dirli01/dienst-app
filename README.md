@@ -2,7 +2,7 @@
 
 Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
 
-**Aktuelle Version: 0.14** vom 27.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.14.apk)
+**Aktuelle Version: 0.15** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.15.apk)
 
 Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
@@ -19,8 +19,10 @@ Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
 Außerdem:
 
+- Tage, an denen etwas nicht stimmt, stehen aufgeklappt oben. Alle anderen sind zugeklappt.
+- Eine kurze Einführung, die du überspringen und jederzeit wiederholen kannst.
 - Einzelne Tage auslassen, wenn ein Einsatz nicht stimmt.
-- Erinnerung 7 und 12 Tage nach dem letzten Lauf, weil TAZE ältere Tage sperrt.
+- Erinnerung 7 und 12 Tage nach dem letzten Lauf, weil TAZE ältere Tage sperrt. Du kannst sie abschalten, ändern, löschen und eigene hinzufügen.
 - Updates direkt aus der App, mit einer Liste der Änderungen.
 - Vorschläge und Fehler über das Teilen-Menü melden.
 
@@ -39,12 +41,14 @@ Du brauchst ein Handy mit Android 8 oder neuer.
 
 ## Benutzen
 
-1. Tippe auf „Zugangsdaten eingeben“ und gib deine Daten für Geocon und TAZE ein.
+1. Tippe auf „Einstellungen“, dann auf „Zugangsdaten“ und gib deine Daten für Geocon und TAZE ein.
 2. Tippe auf „Dienste holen“ und lass die App offen, bis die Liste erscheint. Das dauert ein paar Minuten.
 3. Schau dir jeden Tag an.
 4. Fehlt nur die Umkleide, tippe auf „Umkleide in TAZE speichern …“. Die App zeigt dir alte und neue Zeiten und speichert erst, wenn du zustimmst.
 
-Ein Dienst wird frühestens 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
+Ein Dienst wird 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Diese Wartezeit kannst du unter „Einstellungen“, „Erweiterte Einstellungen“ zwischen 1 und 72 Stunden ändern. Bei weniger als 24 Stunden können Einsätze noch fehlen. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
+
+Unter „Einstellungen“ kannst du außerdem deine Zugangsdaten ändern, zwischen hellem und dunklem Design wählen und die Webseiten von Geocon und TAZE während des Laufs ausblenden.
 
 ## Datenschutz und Sicherheit
 
