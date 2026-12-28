@@ -1,10 +1,19 @@
 {
- "nummer": 17,
- "name": "0.17",
- "neu": "• Die App kann jetzt auch Pausen in TAZE speichern. Trag zuerst die Umkleide ein, dann erscheint der Knopf für die Pause. Gespeichert wird erst, wenn du zustimmst. Stehen an einem Tag zwei Schichten, trägst du die Pause selbst ein.\n• Bei Diensten bis Mitternacht oder länger kam manchmal zu Unrecht der Hinweis, dass der Folgetag nicht lesbar sei. Das ist behoben. Die App liest den Folgetag nicht mehr, weil TAZE alle Einsätze beim Tag des Dienstbeginns zeigt.\n• In den Einstellungen gibt es den neuen Schalter „Automatisch speichern“. Später speichert die App damit von selbst, wenn an einem Tag alles klar ist, und fragt nur bei Unklarheiten. Noch ist das gesperrt, du bestätigst weiterhin jedes Speichern.\n• Fehlende Schichten anlegen ist eingebaut, aber noch gesperrt. Bis dahin zeigt dir die App wie bisher, was du selbst eintragen musst.\n• Nach dem Senden einer Meldung zeigt die App keine Nummer mehr, nur noch, dass sie angekommen ist.",
- "datei": "dienst-app-0.17.apk",
- "sha256": "76f8041f802d35f51b7bfc6550e8fbe8c3fda0d9abf94799e9d504b9fb0d37e6",
+ "nummer": 18,
+ "name": "0.18",
+ "neu": "• Fehlte an einem Diensttag die ganze Schicht in TAZE, konnte die App den Tag nicht laden und hörte dort auf. Jetzt erkennt sie den leeren Tag und zeigt dir die fehlende Schicht an.\n• Das Speichern der Pause brach mit „die Felder für die Pause fehlen“ ab, wenn an dem Tag schon Einsätze standen. Das ist behoben.",
+ "datei": "dienst-app-0.18.apk",
+ "sha256": "5f117d76f01488b3e271d2abad04ab7da11eacffd984ad989c26dcbb76a7e188",
  "verlauf": [
+  {
+   "nummer": 18,
+   "name": "0.18",
+   "datum": "2026-12-28",
+   "punkte": [
+    "Fehlte an einem Diensttag die ganze Schicht in TAZE, konnte die App den Tag nicht laden und hörte dort auf. Jetzt erkennt sie den leeren Tag und zeigt dir die fehlende Schicht an.",
+    "Das Speichern der Pause brach mit „die Felder für die Pause fehlen“ ab, wenn an dem Tag schon Einsätze standen. Das ist behoben."
+   ]
+  },
   {
    "nummer": 17,
    "name": "0.17",

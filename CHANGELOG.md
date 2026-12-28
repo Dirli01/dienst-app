@@ -2,6 +2,14 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.18 (28.12.2026)
+
+- Fehlte an einem Diensttag die ganze Schicht in TAZE, konnte die App den Tag nicht laden und hörte dort auf. Jetzt erkennt sie den leeren Tag und zeigt dir die fehlende Schicht an.
+- Das Speichern der Pause brach mit „die Felder für die Pause fehlen“ ab, wenn an dem Tag schon Einsätze standen. Das ist behoben.
+
+Datei: [dienst-app-0.18.apk](dienst-app-0.18.apk), interne Nummer 18  
+SHA-256: `5f117d76f01488b3e271d2abad04ab7da11eacffd984ad989c26dcbb76a7e188`
+
 ## 0.17 (28.12.2026)
 
 - Die App kann jetzt auch Pausen in TAZE speichern. Trag zuerst die Umkleide ein, dann erscheint der Knopf für die Pause. Gespeichert wird erst, wenn du zustimmst. Stehen an einem Tag zwei Schichten, trägst du die Pause selbst ein.
