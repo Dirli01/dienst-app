@@ -2,7 +2,7 @@
 
 Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
 
-**Aktuelle Version: 0.21** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.21.apk)
+**Aktuelle Version: 0.22** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.22.apk)
 
 Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
@@ -24,7 +24,7 @@ Außerdem:
 - Eine kurze Einführung mit Bildern, die du überspringen und jederzeit wiederholen kannst.
 - Einsätze der Folgeschicht erkennen und nicht mitzählen. Ist die App unsicher, fragt sie, ob der Einsatz deiner war.
 - Einzelne Tage auslassen, wenn ein Einsatz nicht zu dir gehört. Das passiert, wenn sich die Folgeschicht am NIDApad nicht mit eigenen Daten anmeldet.
-- Erinnerung 7 und 12 Tage nach dem letzten Lauf, weil TAZE ältere Tage sperrt. Du kannst sie abschalten, ändern, löschen und eigene hinzufügen.
+- Erinnerung 7 und 12 Tage nach dem letzten Lauf, weil TAZE ältere Tage sperrt. Du kannst sie abschalten, ändern, löschen und eigene hinzufügen. Die App warnt dich, wenn eine Erinnerung für den eingestellten Rückblick zu spät kommt.
 - Updates direkt aus der App, mit einer Liste der Änderungen.
 - Vorschläge und Fehler direkt aus der App melden, auf Wunsch auch per WhatsApp.
 
@@ -50,7 +50,7 @@ Du brauchst ein Handy mit Android 8 oder neuer.
 3. Schau dir jeden Tag an.
 4. Fehlt nur die Umkleide, tippe auf „Umkleide in TAZE speichern …“. Die App zeigt dir alte und neue Zeiten und speichert erst, wenn du zustimmst.
 
-Ein Dienst wird 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Diese Wartezeit kannst du unter „Einstellungen“, „Erweiterte Einstellungen“ zwischen 0 und 336 Stunden frei eintippen. Unter 12 Stunden liegen Einsätze in TAZE vielleicht noch nicht vor. Ab 144 Stunden können Tage schon gesperrt sein, bevor die App sie auswertet. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
+Ein Dienst wird 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Diese Wartezeit kannst du unter „Einstellungen“, „Erweiterte Einstellungen“ zwischen 0 und 336 Stunden frei eintippen. Dort lassen sich auch der Rückblick (3 bis 14 Tage, mehr hilft wegen der Sperre in TAZE nicht) und die Geduld mit langsamen Webseiten (normal, doppelt, dreifach) ändern. Ändere diese Werte nur, wenn du dich auskennst. Unter 12 Stunden liegen Einsätze in TAZE vielleicht noch nicht vor. Ab 144 Stunden können Tage schon gesperrt sein, bevor die App sie auswertet. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
 
 Unter „Einstellungen“ kannst du außerdem deine Zugangsdaten ändern, das Design fest auf hell oder dunkel stellen (im Standard richtet es sich nach dem Handy) und das Fenster mit den Webseiten von Geocon und TAZE während des Laufs ganz ausblenden. Die App arbeitet dann im Hintergrund weiter.
 

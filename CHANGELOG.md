@@ -2,6 +2,16 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.22 (28.12.2026)
+
+- „Erweiterte Einstellungen“ ist jetzt ein eigener Bereich für Leute, die sich auskennen. In der Übersicht steht nur noch der Name.
+- Neu dort: Du kannst einstellen, wie viele Tage die App zurück prüft und wie lange sie auf langsame Webseiten wartet. Die Standardwerte passen für fast alle.
+- Die App warnt dich, wenn eine Erinnerung später kommt, als sie zurück prüft.
+- Dienste holen geht schneller: Fertig geprüfte Tage öffnet die App in Geocon nicht noch einmal, solange der Monatsplan dort unverändert ist. TAZE prüft sie weiterhin jedes Mal.
+
+Datei: [dienst-app-0.22.apk](dienst-app-0.22.apk), interne Nummer 22  
+SHA-256: `269172299ae3853cc23837a8e7807af5bcd988306b33f6333415b9aed626c041`
+
 ## 0.21 (28.12.2026)
 
 - Die App sieht jetzt aus wie die Einstellungen auf einem aktuellen Samsung-Handy: runde Karten, blaue Schalter und klare Überschriften, in Hell und in Dunkel. Auch das App-Symbol ist neu.
