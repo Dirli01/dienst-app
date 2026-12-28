@@ -1,10 +1,19 @@
 {
- "nummer": 24,
- "name": "0.24",
- "neu": "• Wichtiger Fehler behoben: War TAZE sehr langsam, meldete die App vorhandene Schichten als fehlend und wollte sie neu anlegen. Bitte lege mit einer älteren Version keine Schichten an.\n• Eine Schicht gilt jetzt nur noch als fehlend, wenn TAZE das für genau diesen Tag bestätigt hat. Sonst schlägt die App nichts vor. Direkt vor dem Anlegen prüft sie das noch einmal.\n• Nimmt TAZE vorübergehend keine Anfragen mehr an, hört die App sofort auf und sagt dir, wie lange du warten sollst.\n• Der technische Bericht zeigt jetzt, wie schnell TAZE geantwortet hat und was dabei schiefging. Auch der Verbindungsstatus erkennt ein langsames TAZE besser.",
- "datei": "dienst-app-0.24.apk",
- "sha256": "247011c67a71d6fac58e70847b74de2763117cbee864d35c6c93404e4b09367e",
+ "nummer": 26,
+ "name": "0.26",
+ "neu": "• TAZE geht beim zweiten Lauf deutlich schneller: Die App fragt alle Tage auf einmal ab und öffnet nur noch neue und geänderte Tage. Kommt später ein Einsatz dazu, merkt sie das und liest den Tag neu.\n• Das entlastet auch TAZE, weil die App viel weniger Seiten lädt. Beim ersten Lauf nach jedem Update öffnet sie zur Sicherheit noch einmal alle Tage.",
+ "datei": "dienst-app-0.26.apk",
+ "sha256": "c85861f110f26b52a2108b412b2370207f2267dbf6222f5cdd938543fca50bcf",
  "verlauf": [
+  {
+   "nummer": 26,
+   "name": "0.26",
+   "datum": "2026-12-28",
+   "punkte": [
+    "TAZE geht beim zweiten Lauf deutlich schneller: Die App fragt alle Tage auf einmal ab und öffnet nur noch neue und geänderte Tage. Kommt später ein Einsatz dazu, merkt sie das und liest den Tag neu.",
+    "Das entlastet auch TAZE, weil die App viel weniger Seiten lädt. Beim ersten Lauf nach jedem Update öffnet sie zur Sicherheit noch einmal alle Tage."
+   ]
+  },
   {
    "nummer": 24,
    "name": "0.24",
