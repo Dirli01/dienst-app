@@ -2,6 +2,22 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.16 (28.12.2026)
+
+- Einstellungen, Meldungen, Neuerungen und Einführung füllen jetzt den ganzen Bildschirm. Mit dem Pfeil oben oder der Zurück-Geste kommst du wieder eine Seite zurück.
+- Die Wartezeit nach Dienstende tippst du jetzt frei ein, von 0 bis 336 Stunden. Standard bleiben 24 Stunden. Vor den erweiterten Einstellungen kommt ein Hinweis, den du abschalten kannst. Die App warnt dich auch, wenn durch die Wartezeit Einsätze fehlen oder Tage schon gesperrt sein könnten.
+- Einsätze der Folgeschicht zählen nicht mehr mit. Beginnt ein Einsatz erst nach deinem Schichtende und lag davor freie Zeit, ordnet die App ihn der Folgeschicht zu. Ist sie unsicher, fragt sie dich, ob der Einsatz deiner war.
+- Lange Einsätze zählen vollständig, auch wenn sie mehr als zwei Stunden nach deinem Schichtende enden.
+- Endet dein Dienst oder deine Umkleide erst nach Mitternacht, kann die App das jetzt auch speichern. Bisher musstest du es selbst eintragen.
+- Geht ein Dienst über Mitternacht, sieht die App in TAZE auch beim nächsten Tag nach. Steht dort ein Einsatz, der noch zu deinem Dienst gehören könnte, sagt sie es dir.
+- Die App kann in TAZE nie die Bearbeitung einer Schicht abschließen und nichts löschen. Das ist jetzt fest gesperrt.
+- „Fehler melden“ und „Vorschlag machen“ senden jetzt direkt aus der App. Du bekommst eine Nummer zu deiner Meldung. WhatsApp geht weiterhin über einen zweiten Knopf.
+- Deinen Namen kannst du freiwillig dazuschreiben. Das macht Rückfragen leichter. Deine Dienste und Uhrzeiten gehen bei diesem Weg nicht mit.
+- Hast du gerade kein Netz, hebt die App deine Meldung auf und sendet sie beim nächsten Öffnen.
+
+Datei: [dienst-app-0.16.apk](dienst-app-0.16.apk), interne Nummer 16  
+SHA-256: `92c00f1c1debfbe9bdc1e78d93a000a8ea716fbd305824058bc348638fb5d86d`
+
 ## 0.15 (28.12.2026)
 
 - Die Liste ist übersichtlicher: Oben unter „Zu bearbeiten“ stehen aufgeklappt die Tage, an denen etwas nicht stimmt. Alle anderen stehen zugeklappt darunter, auch solche, für die es noch zu früh ist. Tippe auf einen Tag, um ihn auf- oder zuzuklappen.
@@ -19,7 +35,7 @@ SHA-256: `c9e664a2c28489d9a802c86791a341fe15e509d858426d0ce4f02505b71a9f53`
 ## 0.14 (27.12.2026)
 
 - Die App kann jetzt Umkleidezeiten in TAZE speichern. Ging ein Einsatz länger, passt sie auch das Schichtende an. Sie zeigt dir vorher alles und speichert erst, wenn du zustimmst. In Geocon speichert sie nichts.
-- Du kannst einzelne Tage auslassen, zum Beispiel wenn ein Einsatz nicht stimmt, weil die Ummeldung am Funk vergessen wurde.
+- Du kannst einzelne Tage auslassen, zum Beispiel wenn ein Einsatz nicht zu dir gehört, weil sich die Folgeschicht am NIDApad nicht angemeldet hat.
 - Neu ist eine kurze Einführung. Du findest sie unten unter „So funktioniert die App“.
 - Ist eine Schicht in TAZE schon gesperrt, sagt die App jetzt, dass sie den Tag nicht prüfen konnte.
 - Die App erinnert dich 7 und 12 Tage nach dem letzten Lauf, bevor TAZE Tage sperrt. Android fragt dafür einmal, ob sie dir Benachrichtigungen schicken darf.

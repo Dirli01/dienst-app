@@ -2,7 +2,7 @@
 
 Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
 
-**Aktuelle Version: 0.15** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.15.apk)
+**Aktuelle Version: 0.16** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.16.apk)
 
 Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
@@ -21,12 +21,15 @@ Außerdem:
 
 - Tage, an denen etwas nicht stimmt, stehen aufgeklappt oben. Alle anderen sind zugeklappt.
 - Eine kurze Einführung, die du überspringen und jederzeit wiederholen kannst.
-- Einzelne Tage auslassen, wenn ein Einsatz nicht stimmt.
+- Einsätze der Folgeschicht erkennen und nicht mitzählen. Ist die App unsicher, fragt sie, ob der Einsatz deiner war.
+- Einzelne Tage auslassen, wenn ein Einsatz nicht zu dir gehört. Das passiert, wenn sich die Folgeschicht am NIDApad nicht mit eigenen Daten anmeldet.
 - Erinnerung 7 und 12 Tage nach dem letzten Lauf, weil TAZE ältere Tage sperrt. Du kannst sie abschalten, ändern, löschen und eigene hinzufügen.
 - Updates direkt aus der App, mit einer Liste der Änderungen.
-- Vorschläge und Fehler über das Teilen-Menü melden.
+- Vorschläge und Fehler direkt aus der App melden, auf Wunsch auch per WhatsApp.
 
-Die App ist ein Prototyp. Das Speichern in TAZE ist bisher nur an nachgebauten Seiten getestet, der erste Test mit einem echten Dienst steht noch aus. Prüfe deine Zeiten immer selbst.
+- Nie die Bearbeitung einer Schicht in TAZE abschließen und nichts löschen. Beides ist in der App fest gesperrt.
+
+Die App ist ein Prototyp. Umkleidezeiten hat sie mit Version 0.15 am 28.12.2026 zum ersten Mal an einem echten Dienst gespeichert. Ein geändertes Schichtende und Zeiten nach Mitternacht hat die App bisher nur an nachgebauten Seiten gespeichert. Prüfe deine Zeiten immer selbst.
 
 ## Installieren
 
@@ -46,14 +49,15 @@ Du brauchst ein Handy mit Android 8 oder neuer.
 3. Schau dir jeden Tag an.
 4. Fehlt nur die Umkleide, tippe auf „Umkleide in TAZE speichern …“. Die App zeigt dir alte und neue Zeiten und speichert erst, wenn du zustimmst.
 
-Ein Dienst wird 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Diese Wartezeit kannst du unter „Einstellungen“, „Erweiterte Einstellungen“ zwischen 1 und 72 Stunden ändern. Bei weniger als 24 Stunden können Einsätze noch fehlen. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
+Ein Dienst wird 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Diese Wartezeit kannst du unter „Einstellungen“, „Erweiterte Einstellungen“ zwischen 0 und 336 Stunden frei eintippen. Unter 12 Stunden liegen Einsätze in TAZE vielleicht noch nicht vor. Ab 144 Stunden können Tage schon gesperrt sein, bevor die App sie auswertet. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
 
 Unter „Einstellungen“ kannst du außerdem deine Zugangsdaten ändern, zwischen hellem und dunklem Design wählen und die Webseiten von Geocon und TAZE während des Laufs ausblenden.
 
 ## Datenschutz und Sicherheit
 
 - Deine Zugangsdaten bleiben verschlüsselt auf deinem Handy. Die App benutzt sie nur zum Anmelden bei TAZE und Geocon.
-- Es gibt keinen eigenen Server. Für Updates ruft die App dieses Repository auf.
+- Deine Dienste und Zeiten bleiben auf dem Handy. Für Updates ruft die App dieses Repository auf.
+- Meldungen gehen nur ab, wenn du sie sendest. Sie laufen über Cloudflare und werden in einem privaten GitHub-Repository gespeichert. Dienste, Uhrzeiten und Zugangsdaten hängt die App dabei nicht an.
 - Ein Schreibschutz sperrt Änderungen an TAZE und Geocon. Er öffnet sich nur für den einen Eintrag, den du bestätigt hast.
 - Nach dem Speichern lädt die App den Tag neu und prüft, ob alles stimmt.
 - Berichte verschickst du nur selbst. Du siehst sie vorher vollständig.
@@ -78,7 +82,7 @@ Der Quellcode ist hier nicht veröffentlicht. Bitte stell hier keine persönlich
 
 ## Fehler und Vorschläge
 
-Tippe in der App ganz unten auf „Fehler melden“ oder „Vorschlag machen“ und schick die Nachricht per WhatsApp an Dirli.
+Tippe in der App ganz unten auf „Fehler melden“ oder „Vorschlag machen“ und dann auf „Senden“. Ohne Netz hebt die App die Meldung auf und sendet sie beim nächsten Öffnen. Über „Per WhatsApp“ kannst du sie auch selbst verschicken.
 
 ## Hinweis
 

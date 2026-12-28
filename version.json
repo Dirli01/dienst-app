@@ -1,10 +1,27 @@
 {
- "nummer": 15,
- "name": "0.15",
- "neu": "• Die Liste ist übersichtlicher: Oben unter „Zu bearbeiten“ stehen aufgeklappt die Tage, an denen etwas nicht stimmt. Alle anderen stehen zugeklappt darunter, auch solche, für die es noch zu früh ist. Tippe auf einen Tag, um ihn auf- oder zuzuklappen.\n• Die älteren Dienste aus Geocon sind als ganze Liste zugeklappt. Tippe auf die Überschrift, um sie zu sehen.\n• Neu sind Einstellungen. Unter „Erweiterte Einstellungen“ legst du fest, wie lange nach Dienstende die App wartet, bis sie einen Tag auswertet. Standard bleiben 24 Stunden. Das Fragezeichen daneben erklärt die Einstellung.\n• Die App hat jetzt ein dunkles Design. Sie richtet sich nach deinem Handy. In den Einstellungen kannst du auch fest „Hell“ oder „Dunkel“ wählen.\n• Erinnerungen kannst du in den Einstellungen ein- und ausschalten. Unter „Erinnerungen anpassen“ kannst du sie ändern, löschen und eigene hinzufügen. Standard bleiben 7 und 12 Tage nach dem letzten Lauf.\n• Du kannst die Webseiten von Geocon und TAZE während des Laufs ausblenden. Über ihnen steht weiterhin, was die App gerade macht.\n• Deine Zugangsdaten stehen jetzt in den Einstellungen. Fehlen sie noch, sagt dir die App das, wenn du auf „Dienste holen“ tippst.\n• Die Einführung besteht jetzt aus kurzen Schritten. Du kannst vor- und zurückblättern oder sie überspringen. Am Ende führt sie dich zum Mitmachen zu den Einstellungen, zu deinen Zugangsdaten und zu „Dienste holen“. Über „Einführung ansehen“ öffnest du sie jederzeit wieder.",
- "datei": "dienst-app-0.15.apk",
- "sha256": "c9e664a2c28489d9a802c86791a341fe15e509d858426d0ce4f02505b71a9f53",
+ "nummer": 16,
+ "name": "0.16",
+ "neu": "• Einstellungen, Meldungen, Neuerungen und Einführung füllen jetzt den ganzen Bildschirm. Mit dem Pfeil oben oder der Zurück-Geste kommst du wieder eine Seite zurück.\n• Die Wartezeit nach Dienstende tippst du jetzt frei ein, von 0 bis 336 Stunden. Standard bleiben 24 Stunden. Vor den erweiterten Einstellungen kommt ein Hinweis, den du abschalten kannst. Die App warnt dich auch, wenn durch die Wartezeit Einsätze fehlen oder Tage schon gesperrt sein könnten.\n• Einsätze der Folgeschicht zählen nicht mehr mit. Beginnt ein Einsatz erst nach deinem Schichtende und lag davor freie Zeit, ordnet die App ihn der Folgeschicht zu. Ist sie unsicher, fragt sie dich, ob der Einsatz deiner war.\n• Lange Einsätze zählen vollständig, auch wenn sie mehr als zwei Stunden nach deinem Schichtende enden.\n• Endet dein Dienst oder deine Umkleide erst nach Mitternacht, kann die App das jetzt auch speichern. Bisher musstest du es selbst eintragen.\n• Geht ein Dienst über Mitternacht, sieht die App in TAZE auch beim nächsten Tag nach. Steht dort ein Einsatz, der noch zu deinem Dienst gehören könnte, sagt sie es dir.\n• Die App kann in TAZE nie die Bearbeitung einer Schicht abschließen und nichts löschen. Das ist jetzt fest gesperrt.\n• „Fehler melden“ und „Vorschlag machen“ senden jetzt direkt aus der App. Du bekommst eine Nummer zu deiner Meldung. WhatsApp geht weiterhin über einen zweiten Knopf.\n• Deinen Namen kannst du freiwillig dazuschreiben. Das macht Rückfragen leichter. Deine Dienste und Uhrzeiten gehen bei diesem Weg nicht mit.\n• Hast du gerade kein Netz, hebt die App deine Meldung auf und sendet sie beim nächsten Öffnen.",
+ "datei": "dienst-app-0.16.apk",
+ "sha256": "92c00f1c1debfbe9bdc1e78d93a000a8ea716fbd305824058bc348638fb5d86d",
  "verlauf": [
+  {
+   "nummer": 16,
+   "name": "0.16",
+   "datum": "2026-12-28",
+   "punkte": [
+    "Einstellungen, Meldungen, Neuerungen und Einführung füllen jetzt den ganzen Bildschirm. Mit dem Pfeil oben oder der Zurück-Geste kommst du wieder eine Seite zurück.",
+    "Die Wartezeit nach Dienstende tippst du jetzt frei ein, von 0 bis 336 Stunden. Standard bleiben 24 Stunden. Vor den erweiterten Einstellungen kommt ein Hinweis, den du abschalten kannst. Die App warnt dich auch, wenn durch die Wartezeit Einsätze fehlen oder Tage schon gesperrt sein könnten.",
+    "Einsätze der Folgeschicht zählen nicht mehr mit. Beginnt ein Einsatz erst nach deinem Schichtende und lag davor freie Zeit, ordnet die App ihn der Folgeschicht zu. Ist sie unsicher, fragt sie dich, ob der Einsatz deiner war.",
+    "Lange Einsätze zählen vollständig, auch wenn sie mehr als zwei Stunden nach deinem Schichtende enden.",
+    "Endet dein Dienst oder deine Umkleide erst nach Mitternacht, kann die App das jetzt auch speichern. Bisher musstest du es selbst eintragen.",
+    "Geht ein Dienst über Mitternacht, sieht die App in TAZE auch beim nächsten Tag nach. Steht dort ein Einsatz, der noch zu deinem Dienst gehören könnte, sagt sie es dir.",
+    "Die App kann in TAZE nie die Bearbeitung einer Schicht abschließen und nichts löschen. Das ist jetzt fest gesperrt.",
+    "„Fehler melden“ und „Vorschlag machen“ senden jetzt direkt aus der App. Du bekommst eine Nummer zu deiner Meldung. WhatsApp geht weiterhin über einen zweiten Knopf.",
+    "Deinen Namen kannst du freiwillig dazuschreiben. Das macht Rückfragen leichter. Deine Dienste und Uhrzeiten gehen bei diesem Weg nicht mit.",
+    "Hast du gerade kein Netz, hebt die App deine Meldung auf und sendet sie beim nächsten Öffnen."
+   ]
+  },
   {
    "nummer": 15,
    "name": "0.15",
@@ -26,7 +43,7 @@
    "datum": "2026-12-27",
    "punkte": [
     "Die App kann jetzt Umkleidezeiten in TAZE speichern. Ging ein Einsatz länger, passt sie auch das Schichtende an. Sie zeigt dir vorher alles und speichert erst, wenn du zustimmst. In Geocon speichert sie nichts.",
-    "Du kannst einzelne Tage auslassen, zum Beispiel wenn ein Einsatz nicht stimmt, weil die Ummeldung am Funk vergessen wurde.",
+    "Du kannst einzelne Tage auslassen, zum Beispiel wenn ein Einsatz nicht zu dir gehört, weil sich die Folgeschicht am NIDApad nicht angemeldet hat.",
     "Neu ist eine kurze Einführung. Du findest sie unten unter „So funktioniert die App“.",
     "Ist eine Schicht in TAZE schon gesperrt, sagt die App jetzt, dass sie den Tag nicht prüfen konnte.",
     "Die App erinnert dich 7 und 12 Tage nach dem letzten Lauf, bevor TAZE Tage sperrt. Android fragt dafür einmal, ob sie dir Benachrichtigungen schicken darf."
