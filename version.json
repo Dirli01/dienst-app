@@ -1,10 +1,19 @@
 {
- "nummer": 22,
- "name": "0.22",
- "neu": "• „Erweiterte Einstellungen“ ist jetzt ein eigener Bereich für Leute, die sich auskennen. In der Übersicht steht nur noch der Name.\n• Neu dort: Du kannst einstellen, wie viele Tage die App zurück prüft und wie lange sie auf langsame Webseiten wartet. Die Standardwerte passen für fast alle.\n• Die App warnt dich, wenn eine Erinnerung später kommt, als sie zurück prüft.\n• Dienste holen geht schneller: Fertig geprüfte Tage öffnet die App in Geocon nicht noch einmal, solange der Monatsplan dort unverändert ist. TAZE prüft sie weiterhin jedes Mal.",
- "datei": "dienst-app-0.22.apk",
- "sha256": "269172299ae3853cc23837a8e7807af5bcd988306b33f6333415b9aed626c041",
+ "nummer": 23,
+ "name": "0.23",
+ "neu": "• Fehler behoben: Manchmal brach Geocon beim Zurückblättern in den Vormonat ab, und es gab keinen Probelauf. Die App wartet jetzt, bis der Monat vollständig geladen ist.\n• Lädt der Vormonat gar nicht, prüft die App trotzdem die Tage des aktuellen Monats und sagt dir, was fehlt.",
+ "datei": "dienst-app-0.23.apk",
+ "sha256": "a6c4ed2f89bfbeea0cc31ebc68315eb2b300d54f55a27d4fde311e4a7ac78965",
  "verlauf": [
+  {
+   "nummer": 23,
+   "name": "0.23",
+   "datum": "2026-12-28",
+   "punkte": [
+    "Fehler behoben: Manchmal brach Geocon beim Zurückblättern in den Vormonat ab, und es gab keinen Probelauf. Die App wartet jetzt, bis der Monat vollständig geladen ist.",
+    "Lädt der Vormonat gar nicht, prüft die App trotzdem die Tage des aktuellen Monats und sagt dir, was fehlt."
+   ]
+  },
   {
    "nummer": 22,
    "name": "0.22",

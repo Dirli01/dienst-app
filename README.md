@@ -2,7 +2,7 @@
 
 Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
 
-**Aktuelle Version: 0.22** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.22.apk)
+**Aktuelle Version: 0.23** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.23.apk)
 
 Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 

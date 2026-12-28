@@ -2,6 +2,14 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.23 (28.12.2026)
+
+- Fehler behoben: Manchmal brach Geocon beim Zurückblättern in den Vormonat ab, und es gab keinen Probelauf. Die App wartet jetzt, bis der Monat vollständig geladen ist.
+- Lädt der Vormonat gar nicht, prüft die App trotzdem die Tage des aktuellen Monats und sagt dir, was fehlt.
+
+Datei: [dienst-app-0.23.apk](dienst-app-0.23.apk), interne Nummer 23  
+SHA-256: `a6c4ed2f89bfbeea0cc31ebc68315eb2b300d54f55a27d4fde311e4a7ac78965`
+
 ## 0.22 (28.12.2026)
 
 - „Erweiterte Einstellungen“ ist jetzt ein eigener Bereich für Leute, die sich auskennen. In der Übersicht steht nur noch der Name.
