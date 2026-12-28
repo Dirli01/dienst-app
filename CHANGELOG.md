@@ -2,6 +2,16 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.19 (28.12.2026)
+
+- Die App kann jetzt fehlende Schichten in TAZE anlegen. Umkleide und Pause trägst du danach mit den nächsten Knöpfen ein.
+- Die App kann jetzt Überstunden mit Einsatznummer in Geocon vorschlagen. Überstunden nach Mitternacht, bei REF und an Tagen mit mehreren Diensten trägst du weiter selbst ein.
+- Beides ist neu und wurde noch nie an einem echten Dienst gespeichert. Gespeichert wird erst, wenn du zustimmst. Sieh danach bitte selbst in TAZE oder Geocon nach, ob alles stimmt.
+- Lädt TAZE sehr langsam, hält die App eine Schicht nicht mehr versehentlich für fehlend. Außerdem liest sie die Tage wieder schneller.
+
+Datei: [dienst-app-0.19.apk](dienst-app-0.19.apk), interne Nummer 19  
+SHA-256: `efe8647a5e355ba399cda8baad39854cb86c76dd9c2781d7681739f972948c5b`
+
 ## 0.18 (28.12.2026)
 
 - Fehlte an einem Diensttag die ganze Schicht in TAZE, konnte die App den Tag nicht laden und hörte dort auf. Jetzt erkennt sie den leeren Tag und zeigt dir die fehlende Schicht an.

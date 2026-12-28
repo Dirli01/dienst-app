@@ -1,10 +1,21 @@
 {
- "nummer": 18,
- "name": "0.18",
- "neu": "• Fehlte an einem Diensttag die ganze Schicht in TAZE, konnte die App den Tag nicht laden und hörte dort auf. Jetzt erkennt sie den leeren Tag und zeigt dir die fehlende Schicht an.\n• Das Speichern der Pause brach mit „die Felder für die Pause fehlen“ ab, wenn an dem Tag schon Einsätze standen. Das ist behoben.",
- "datei": "dienst-app-0.18.apk",
- "sha256": "5f117d76f01488b3e271d2abad04ab7da11eacffd984ad989c26dcbb76a7e188",
+ "nummer": 19,
+ "name": "0.19",
+ "neu": "• Die App kann jetzt fehlende Schichten in TAZE anlegen. Umkleide und Pause trägst du danach mit den nächsten Knöpfen ein.\n• Die App kann jetzt Überstunden mit Einsatznummer in Geocon vorschlagen. Überstunden nach Mitternacht, bei REF und an Tagen mit mehreren Diensten trägst du weiter selbst ein.\n• Beides ist neu und wurde noch nie an einem echten Dienst gespeichert. Gespeichert wird erst, wenn du zustimmst. Sieh danach bitte selbst in TAZE oder Geocon nach, ob alles stimmt.\n• Lädt TAZE sehr langsam, hält die App eine Schicht nicht mehr versehentlich für fehlend. Außerdem liest sie die Tage wieder schneller.",
+ "datei": "dienst-app-0.19.apk",
+ "sha256": "efe8647a5e355ba399cda8baad39854cb86c76dd9c2781d7681739f972948c5b",
  "verlauf": [
+  {
+   "nummer": 19,
+   "name": "0.19",
+   "datum": "2026-12-28",
+   "punkte": [
+    "Die App kann jetzt fehlende Schichten in TAZE anlegen. Umkleide und Pause trägst du danach mit den nächsten Knöpfen ein.",
+    "Die App kann jetzt Überstunden mit Einsatznummer in Geocon vorschlagen. Überstunden nach Mitternacht, bei REF und an Tagen mit mehreren Diensten trägst du weiter selbst ein.",
+    "Beides ist neu und wurde noch nie an einem echten Dienst gespeichert. Gespeichert wird erst, wenn du zustimmst. Sieh danach bitte selbst in TAZE oder Geocon nach, ob alles stimmt.",
+    "Lädt TAZE sehr langsam, hält die App eine Schicht nicht mehr versehentlich für fehlend. Außerdem liest sie die Tage wieder schneller."
+   ]
+  },
   {
    "nummer": 18,
    "name": "0.18",
