@@ -1,0 +1,112 @@
+# Änderungsliste
+
+Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
+
+## 0.14 (27.12.2026)
+
+- Die App kann jetzt Umkleidezeiten in TAZE speichern. Ging ein Einsatz länger, passt sie auch das Schichtende an. Sie zeigt dir vorher alles und speichert erst, wenn du zustimmst. In Geocon speichert sie nichts.
+- Du kannst einzelne Tage auslassen, zum Beispiel wenn ein Einsatz nicht stimmt, weil die Ummeldung am Funk vergessen wurde.
+- Neu ist eine kurze Einführung. Du findest sie unten unter „So funktioniert die App“.
+- Ist eine Schicht in TAZE schon gesperrt, sagt die App jetzt, dass sie den Tag nicht prüfen konnte.
+- Die App erinnert dich 7 und 12 Tage nach dem letzten Lauf, bevor TAZE Tage sperrt. Android fragt dafür einmal, ob sie dir Benachrichtigungen schicken darf.
+
+Datei: [dienst-app-0.14.apk](dienst-app-0.14.apk), interne Nummer 14  
+SHA-256: `ef19c41cfa14fc26da77d2e55cf887e3b2c6bdb0064510bb11cfa6bc82956319`
+
+## 0.13 (27.12.2026)
+
+- Fehler aus 0.12 behoben: Die App vergleicht deine Überstunden wieder mit denen, die schon in Geocon stehen, statt dich jeden Tag selbst nachsehen zu lassen.
+
+Datei: [dienst-app-0.13.apk](dienst-app-0.13.apk), interne Nummer 13  
+SHA-256: `eaba26d1b692fad55c61a1aecfb59eaf45dc1c10faa0c5d17fe45728769dcdba`
+
+## 0.12 (27.12.2026)
+
+- Die App prüft jetzt, ob Geocon wirklich den richtigen Tag anzeigt, bevor sie damit rechnet.
+- Sie schließt jeden geöffneten Tag sofort wieder. Der Schreibschutz bleibt dabei an, es wird also nichts verändert.
+- Zeigt Geocon etwas Unbekanntes, rät die App nicht, sondern bittet dich, den Tag selbst anzusehen.
+
+Datei: [dienst-app-0.12.apk](dienst-app-0.12.apk), interne Nummer 12  
+SHA-256: `d6cb223802772dbf56279d4d8301861a16d5e78a3da6a39ef869d06e4df30eaa`
+
+## 0.11 (27.12.2026)
+
+- Beim Lesen von Tagen in Geocon sperrt die App jede Anfrage, die nach Ändern aussieht.
+- Der technische Bericht ist wieder kürzer.
+
+Datei: [dienst-app-0.11.apk](dienst-app-0.11.apk), interne Nummer 11  
+SHA-256: `a753df8e3ec419e813318cf87d6f421063f294ed768347f23e945a72088a139c`
+
+## 0.10 (27.12.2026)
+
+- Freie Tage melden nicht mehr fälschlich, dass die Uhrzeit unlesbar ist.
+- Die App erkennt Überstunden, die schon in Geocon stehen, und schlägt sie nicht noch einmal vor. Dafür öffnet sie einzelne Tage nur zum Lesen.
+
+Datei: [dienst-app-0.10.apk](dienst-app-0.10.apk), interne Nummer 10  
+SHA-256: `23e131f2535c6ac851ccbbaf149363fcf6a7fe2c9919cec2cff8c2081b8df624`
+
+## 0.9 (27.12.2026)
+
+- Das Holen der Dienste geht schneller, weil die Pausen zwischen den TAZE-Tagen wegfallen.
+
+Datei: [dienst-app-0.9.apk](dienst-app-0.9.apk), interne Nummer 9  
+SHA-256: `1247cce22221d525268b9b5a645e6d2e78ef8b8d0780472d1f928e1f7da48227`
+
+## 0.8 (27.12.2026)
+
+- Der Bericht enthält jetzt auch den Probelauf mit den Diensten und Uhrzeiten auffälliger Tage. Einsatznummern stehen nicht darin.
+- Willst du deine Dienste nicht mitschicken, nimm vor dem Senden den Haken bei „Probelauf mitschicken“ weg.
+
+Datei: [dienst-app-0.8.apk](dienst-app-0.8.apk), interne Nummer 8  
+SHA-256: `fff9b0d6fd589615062d0c88f6518c7ada8088aa62fac47cf3c12dd6b54a2b0c`
+
+## 0.7 (27.12.2026)
+
+- Bei Vorschlägen und Fehlern steht jetzt dabei, wohin damit: per WhatsApp an Dirli.
+
+Datei: [dienst-app-0.7.apk](dienst-app-0.7.apk), interne Nummer 7  
+SHA-256: `193514d2110ac8f3320cc4732a749c1b0098ea9cbae154799ac5ffecb6abb86a`
+
+## 0.6 (27.12.2026)
+
+- Ganz unten kannst du jetzt Vorschläge machen und Fehler melden.
+- Bei einem Fehler hängt die App den technischen Bericht selbst an. Deine Zugangsdaten und Dienste stehen nicht darin.
+- Du siehst alles, bevor du es verschickst, und wählst selbst, worüber du es sendest.
+
+Datei: [dienst-app-0.6.apk](dienst-app-0.6.apk), interne Nummer 6  
+SHA-256: `e23e24e4e291c9b073a06f079bb15b6e4a64a4225aea50ffc7438b233f594e76`
+
+## 0.5 (27.12.2026)
+
+- Vor jedem Update siehst du, was sich ändert.
+- Nach dem Update zeigt die App die Neuerungen einmal an. Unten kannst du sie jederzeit nachlesen.
+
+Datei: [dienst-app-0.5.apk](dienst-app-0.5.apk), interne Nummer 5  
+SHA-256: `a9a7a14aebd7768207cf804c68d00b45909d83352f66f785ef2e8dd3541e6d10`
+
+## 0.4 (27.12.2026)
+
+- Probelauf: Die App zeigt für jeden Dienst, was sie bei Umkleide, Pause, Überstunden und fehlenden Schichten eintragen würde.
+- Sie sagt auch, was schon passt und was du selbst prüfen solltest.
+- Gespeichert wird weiterhin nichts.
+
+Datei: [dienst-app-0.4.apk](dienst-app-0.4.apk), interne Nummer 4  
+SHA-256: `ccfe8e55f18ac0c54175328a500fc3a00569df60f493a4a546ecb7810a1aeecc`
+
+## 0.3 (27.12.2026)
+
+- Die App findet neue Versionen selbst.
+
+Die Datei zu dieser Version liegt nicht in diesem Repository.
+
+## 0.2 (27.12.2026)
+
+- TAZE wird langsamer und nur an Diensttagen abgefragt, damit die Seiten zuverlässiger laden.
+
+Die Datei zu dieser Version liegt nicht in diesem Repository.
+
+## 0.1 (27.12.2026)
+
+- Erste Version: Die App zeigt deine Dienste aus Geocon und TAZE.
+
+Die Datei zu dieser Version liegt nicht in diesem Repository.

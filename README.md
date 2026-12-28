@@ -1,1 +1,81 @@
-# dienst-app
+# Dienst-App
+
+Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
+
+**Aktuelle Version: 0.14** vom 27.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.14.apk)
+
+Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
+
+## Was die App kann
+
+| Bereich | Anzeigen | Speichern |
+|---|---|---|
+| Umkleidezeit in TAZE | ja | ja, nach deiner Bestätigung |
+| Schichtende in TAZE, wenn ein Einsatz länger ging | ja | ja, zusammen mit der Umkleidezeit |
+| Pause in TAZE | ja | nein, bitte selbst eintragen |
+| Fehlende Schicht in TAZE | ja | nein, bitte selbst eintragen |
+| Früherer Schichtbeginn in TAZE | ja | nein, bitte selbst eintragen |
+| Überstunden mit Einsatznummer in Geocon | ja | nein, bitte selbst eintragen |
+
+Außerdem:
+
+- Einzelne Tage auslassen, wenn ein Einsatz nicht stimmt.
+- Erinnerung 7 und 12 Tage nach dem letzten Lauf, weil TAZE ältere Tage sperrt.
+- Updates direkt aus der App, mit einer Liste der Änderungen.
+- Vorschläge und Fehler über das Teilen-Menü melden.
+
+Die App ist ein Prototyp. Das Speichern in TAZE ist bisher nur an nachgebauten Seiten getestet, der erste Test mit einem echten Dienst steht noch aus. Prüfe deine Zeiten immer selbst.
+
+## Installieren
+
+Du brauchst ein Handy mit Android 8 oder neuer.
+
+1. Lade oben die aktuelle Version herunter.
+2. Öffne die Datei auf dem Handy.
+3. Android fragt, ob du Apps aus dieser Quelle erlauben willst. Stimme zu.
+4. Tippe auf „Installieren“.
+
+**Samsung:** Meldet das Handy, dass die Installation blockiert ist, schalte in den Einstellungen unter „Sicherheit und Datenschutz“ den „Auto Blocker“ für die Installation aus. Schalte ihn danach wieder ein.
+
+## Benutzen
+
+1. Tippe auf „Zugangsdaten eingeben“ und gib deine Daten für Geocon und TAZE ein.
+2. Tippe auf „Dienste holen“ und lass die App offen, bis die Liste erscheint. Das dauert ein paar Minuten.
+3. Schau dir jeden Tag an.
+4. Fehlt nur die Umkleide, tippe auf „Umkleide in TAZE speichern …“. Die App zeigt dir alte und neue Zeiten und speichert erst, wenn du zustimmst.
+
+Ein Dienst wird frühestens 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
+
+## Datenschutz und Sicherheit
+
+- Deine Zugangsdaten bleiben verschlüsselt auf deinem Handy. Die App benutzt sie nur zum Anmelden bei TAZE und Geocon.
+- Es gibt keinen eigenen Server. Für Updates ruft die App dieses Repository auf.
+- Ein Schreibschutz sperrt Änderungen an TAZE und Geocon. Er öffnet sich nur für den einen Eintrag, den du bestätigt hast.
+- Nach dem Speichern lädt die App den Tag neu und prüft, ob alles stimmt.
+- Berichte verschickst du nur selbst. Du siehst sie vorher vollständig.
+- Vor jedem Update prüft die App die Prüfsumme der Datei. Android nimmt nur Updates an, die mit demselben Schlüssel signiert sind.
+
+Fingerabdruck des Signaturzertifikats (SHA-256):
+
+```
+7cf209b96b768bbeb50dc68c33be46bc2f9b46352c75757983f77aafc7255a48
+```
+
+## Was in diesem Repository liegt
+
+| Datei | Zweck |
+|---|---|
+| `dienst-app-X.Y.apk` | Die fertige App. Ältere Versionen bleiben liegen, damit verschickte Links weiter funktionieren. |
+| `version.json` | Daran erkennt die App, ob es ein Update gibt. Enthält Dateiname, Prüfsumme und Neuerungen. |
+| `CHANGELOG.md` | Änderungen aller Versionen mit Datum und Prüfsumme. |
+| `README.md` | Diese Beschreibung. |
+
+Der Quellcode ist hier nicht veröffentlicht. Bitte stell hier keine persönlichen Daten, Dienstpläne oder Zugangsdaten ein, denn alles in diesem Repository ist öffentlich.
+
+## Fehler und Vorschläge
+
+Tippe in der App ganz unten auf „Fehler melden“ oder „Vorschlag machen“ und schick die Nachricht per WhatsApp an Dirli.
+
+## Hinweis
+
+Das ist ein privates Projekt und keine offizielle App der Hersteller von TAZE oder Geocon. Du benutzt sie auf eigene Verantwortung.
