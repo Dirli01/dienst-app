@@ -2,7 +2,7 @@
 
 Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
 
-**Aktuelle Version: 0.16** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.16.apk)
+**Aktuelle Version: 0.17** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.17.apk)
 
 Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
@@ -12,7 +12,7 @@ Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 |---|---|---|
 | Umkleidezeit in TAZE | ja | ja, nach deiner Bestätigung |
 | Schichtende in TAZE, wenn ein Einsatz länger ging | ja | ja, zusammen mit der Umkleidezeit |
-| Pause in TAZE | ja | nein, bitte selbst eintragen |
+| Pause in TAZE | ja | ja, nach deiner Bestätigung und erst nach der Umkleidezeit |
 | Fehlende Schicht in TAZE | ja | nein, bitte selbst eintragen |
 | Früherer Schichtbeginn in TAZE | ja | nein, bitte selbst eintragen |
 | Überstunden mit Einsatznummer in Geocon | ja | nein, bitte selbst eintragen |
@@ -29,7 +29,7 @@ Außerdem:
 
 - Nie die Bearbeitung einer Schicht in TAZE abschließen und nichts löschen. Beides ist in der App fest gesperrt.
 
-Die App ist ein Prototyp. Umkleidezeiten hat sie mit Version 0.15 am 28.12.2026 zum ersten Mal an einem echten Dienst gespeichert. Ein geändertes Schichtende und Zeiten nach Mitternacht hat die App bisher nur an nachgebauten Seiten gespeichert. Prüfe deine Zeiten immer selbst.
+Die App ist ein Prototyp. Umkleidezeiten hat sie mit Version 0.15 am 28.12.2026 zum ersten Mal an einem echten Dienst gespeichert. Pausen, ein geändertes Schichtende und Zeiten nach Mitternacht hat die App bisher nur an nachgebauten Seiten gespeichert. Prüfe deine Zeiten immer selbst.
 
 ## Installieren
 

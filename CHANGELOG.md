@@ -2,6 +2,17 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.17 (28.12.2026)
+
+- Die App kann jetzt auch Pausen in TAZE speichern. Trag zuerst die Umkleide ein, dann erscheint der Knopf für die Pause. Gespeichert wird erst, wenn du zustimmst. Stehen an einem Tag zwei Schichten, trägst du die Pause selbst ein.
+- Bei Diensten bis Mitternacht oder länger kam manchmal zu Unrecht der Hinweis, dass der Folgetag nicht lesbar sei. Das ist behoben. Die App liest den Folgetag nicht mehr, weil TAZE alle Einsätze beim Tag des Dienstbeginns zeigt.
+- In den Einstellungen gibt es den neuen Schalter „Automatisch speichern“. Später speichert die App damit von selbst, wenn an einem Tag alles klar ist, und fragt nur bei Unklarheiten. Noch ist das gesperrt, du bestätigst weiterhin jedes Speichern.
+- Fehlende Schichten anlegen ist eingebaut, aber noch gesperrt. Bis dahin zeigt dir die App wie bisher, was du selbst eintragen musst.
+- Nach dem Senden einer Meldung zeigt die App keine Nummer mehr, nur noch, dass sie angekommen ist.
+
+Datei: [dienst-app-0.17.apk](dienst-app-0.17.apk), interne Nummer 17  
+SHA-256: `76f8041f802d35f51b7bfc6550e8fbe8c3fda0d9abf94799e9d504b9fb0d37e6`
+
 ## 0.16 (28.12.2026)
 
 - Einstellungen, Meldungen, Neuerungen und Einführung füllen jetzt den ganzen Bildschirm. Mit dem Pfeil oben oder der Zurück-Geste kommst du wieder eine Seite zurück.

@@ -1,10 +1,22 @@
 {
- "nummer": 16,
- "name": "0.16",
- "neu": "• Einstellungen, Meldungen, Neuerungen und Einführung füllen jetzt den ganzen Bildschirm. Mit dem Pfeil oben oder der Zurück-Geste kommst du wieder eine Seite zurück.\n• Die Wartezeit nach Dienstende tippst du jetzt frei ein, von 0 bis 336 Stunden. Standard bleiben 24 Stunden. Vor den erweiterten Einstellungen kommt ein Hinweis, den du abschalten kannst. Die App warnt dich auch, wenn durch die Wartezeit Einsätze fehlen oder Tage schon gesperrt sein könnten.\n• Einsätze der Folgeschicht zählen nicht mehr mit. Beginnt ein Einsatz erst nach deinem Schichtende und lag davor freie Zeit, ordnet die App ihn der Folgeschicht zu. Ist sie unsicher, fragt sie dich, ob der Einsatz deiner war.\n• Lange Einsätze zählen vollständig, auch wenn sie mehr als zwei Stunden nach deinem Schichtende enden.\n• Endet dein Dienst oder deine Umkleide erst nach Mitternacht, kann die App das jetzt auch speichern. Bisher musstest du es selbst eintragen.\n• Geht ein Dienst über Mitternacht, sieht die App in TAZE auch beim nächsten Tag nach. Steht dort ein Einsatz, der noch zu deinem Dienst gehören könnte, sagt sie es dir.\n• Die App kann in TAZE nie die Bearbeitung einer Schicht abschließen und nichts löschen. Das ist jetzt fest gesperrt.\n• „Fehler melden“ und „Vorschlag machen“ senden jetzt direkt aus der App. Du bekommst eine Nummer zu deiner Meldung. WhatsApp geht weiterhin über einen zweiten Knopf.\n• Deinen Namen kannst du freiwillig dazuschreiben. Das macht Rückfragen leichter. Deine Dienste und Uhrzeiten gehen bei diesem Weg nicht mit.\n• Hast du gerade kein Netz, hebt die App deine Meldung auf und sendet sie beim nächsten Öffnen.",
- "datei": "dienst-app-0.16.apk",
- "sha256": "92c00f1c1debfbe9bdc1e78d93a000a8ea716fbd305824058bc348638fb5d86d",
+ "nummer": 17,
+ "name": "0.17",
+ "neu": "• Die App kann jetzt auch Pausen in TAZE speichern. Trag zuerst die Umkleide ein, dann erscheint der Knopf für die Pause. Gespeichert wird erst, wenn du zustimmst. Stehen an einem Tag zwei Schichten, trägst du die Pause selbst ein.\n• Bei Diensten bis Mitternacht oder länger kam manchmal zu Unrecht der Hinweis, dass der Folgetag nicht lesbar sei. Das ist behoben. Die App liest den Folgetag nicht mehr, weil TAZE alle Einsätze beim Tag des Dienstbeginns zeigt.\n• In den Einstellungen gibt es den neuen Schalter „Automatisch speichern“. Später speichert die App damit von selbst, wenn an einem Tag alles klar ist, und fragt nur bei Unklarheiten. Noch ist das gesperrt, du bestätigst weiterhin jedes Speichern.\n• Fehlende Schichten anlegen ist eingebaut, aber noch gesperrt. Bis dahin zeigt dir die App wie bisher, was du selbst eintragen musst.\n• Nach dem Senden einer Meldung zeigt die App keine Nummer mehr, nur noch, dass sie angekommen ist.",
+ "datei": "dienst-app-0.17.apk",
+ "sha256": "76f8041f802d35f51b7bfc6550e8fbe8c3fda0d9abf94799e9d504b9fb0d37e6",
  "verlauf": [
+  {
+   "nummer": 17,
+   "name": "0.17",
+   "datum": "2026-12-28",
+   "punkte": [
+    "Die App kann jetzt auch Pausen in TAZE speichern. Trag zuerst die Umkleide ein, dann erscheint der Knopf für die Pause. Gespeichert wird erst, wenn du zustimmst. Stehen an einem Tag zwei Schichten, trägst du die Pause selbst ein.",
+    "Bei Diensten bis Mitternacht oder länger kam manchmal zu Unrecht der Hinweis, dass der Folgetag nicht lesbar sei. Das ist behoben. Die App liest den Folgetag nicht mehr, weil TAZE alle Einsätze beim Tag des Dienstbeginns zeigt.",
+    "In den Einstellungen gibt es den neuen Schalter „Automatisch speichern“. Später speichert die App damit von selbst, wenn an einem Tag alles klar ist, und fragt nur bei Unklarheiten. Noch ist das gesperrt, du bestätigst weiterhin jedes Speichern.",
+    "Fehlende Schichten anlegen ist eingebaut, aber noch gesperrt. Bis dahin zeigt dir die App wie bisher, was du selbst eintragen musst.",
+    "Nach dem Senden einer Meldung zeigt die App keine Nummer mehr, nur noch, dass sie angekommen ist."
+   ]
+  },
   {
    "nummer": 16,
    "name": "0.16",
