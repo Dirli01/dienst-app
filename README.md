@@ -2,7 +2,7 @@
 
 Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
 
-**Aktuelle Version: 0.19** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.19.apk)
+**Aktuelle Version: 0.20** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.20.apk)
 
 Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
@@ -19,8 +19,9 @@ Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
 Außerdem:
 
-- Tage, an denen etwas nicht stimmt, stehen aufgeklappt oben. Alle anderen sind zugeklappt.
-- Eine kurze Einführung, die du überspringen und jederzeit wiederholen kannst.
+- Tage, an denen etwas nicht stimmt, stehen aufgeklappt oben. Tage ohne Handlungsbedarf sind zusammengeklappt, mit einer kurzen Zusammenfassung. Ältere und in TAZE gesperrte Dienste stehen ganz unten.
+- Ladebalken mit geschätzter Restzeit und Anzeige, wie gut die Verbindung ist. Bricht sie ab, zeigt die App keine halb geladenen Dienste.
+- Eine kurze Einführung mit Bildern, die du überspringen und jederzeit wiederholen kannst.
 - Einsätze der Folgeschicht erkennen und nicht mitzählen. Ist die App unsicher, fragt sie, ob der Einsatz deiner war.
 - Einzelne Tage auslassen, wenn ein Einsatz nicht zu dir gehört. Das passiert, wenn sich die Folgeschicht am NIDApad nicht mit eigenen Daten anmeldet.
 - Erinnerung 7 und 12 Tage nach dem letzten Lauf, weil TAZE ältere Tage sperrt. Du kannst sie abschalten, ändern, löschen und eigene hinzufügen.
@@ -51,7 +52,7 @@ Du brauchst ein Handy mit Android 8 oder neuer.
 
 Ein Dienst wird 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Diese Wartezeit kannst du unter „Einstellungen“, „Erweiterte Einstellungen“ zwischen 0 und 336 Stunden frei eintippen. Unter 12 Stunden liegen Einsätze in TAZE vielleicht noch nicht vor. Ab 144 Stunden können Tage schon gesperrt sein, bevor die App sie auswertet. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
 
-Unter „Einstellungen“ kannst du außerdem deine Zugangsdaten ändern, zwischen hellem und dunklem Design wählen und die Webseiten von Geocon und TAZE während des Laufs ausblenden.
+Unter „Einstellungen“ kannst du außerdem deine Zugangsdaten ändern, das Design fest auf hell oder dunkel stellen (im Standard richtet es sich nach dem Handy) und die Webseiten von Geocon und TAZE während des Laufs ausblenden.
 
 ## Datenschutz und Sicherheit
 

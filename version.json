@@ -1,10 +1,24 @@
 {
- "nummer": 19,
- "name": "0.19",
- "neu": "• Die App kann jetzt fehlende Schichten in TAZE anlegen. Umkleide und Pause trägst du danach mit den nächsten Knöpfen ein.\n• Die App kann jetzt Überstunden mit Einsatznummer in Geocon vorschlagen. Überstunden nach Mitternacht, bei REF und an Tagen mit mehreren Diensten trägst du weiter selbst ein.\n• Beides ist neu und wurde noch nie an einem echten Dienst gespeichert. Gespeichert wird erst, wenn du zustimmst. Sieh danach bitte selbst in TAZE oder Geocon nach, ob alles stimmt.\n• Lädt TAZE sehr langsam, hält die App eine Schicht nicht mehr versehentlich für fehlend. Außerdem liest sie die Tage wieder schneller.",
- "datei": "dienst-app-0.19.apk",
- "sha256": "efe8647a5e355ba399cda8baad39854cb86c76dd9c2781d7681739f972948c5b",
+ "nummer": 20,
+ "name": "0.20",
+ "neu": "• Beim Dienste holen siehst du jetzt einen Ladebalken und die geschätzte Restzeit. Die App lernt aus deinen letzten Läufen, deshalb wird die Schätzung nach dem ersten Mal genauer.\n• Über dem Balken steht, ob die Verbindung gut, langsam oder unterbrochen ist.\n• Scheitert das Holen an der Verbindung, zeigt die App eine Fehlermeldung und keine halb geladenen Dienste mehr. Den technischen Bericht kannst du trotzdem über „Fehler melden“ schicken.\n• Tage, an denen nichts zu tun ist, sind jetzt zusammengeklappt. Darunter steht kurz, wie viele Tage geprüft wurden und an welchen alles passt.\n• Tage, die TAZE schon gesperrt hat, stehen jetzt ganz unten bei den älteren Diensten.\n• Jede Seite der Einführung hat jetzt ein Bild. Du findest sie über „Einführung ansehen“.\n• Hell oder dunkel richtet sich im Standard nach deinem Handy. In den Einstellungen steht das jetzt klar dabei.",
+ "datei": "dienst-app-0.20.apk",
+ "sha256": "01fb5026fd80657a40143954fe54a8705e3091838e3c0c5ddb04a9c0d0848799",
  "verlauf": [
+  {
+   "nummer": 20,
+   "name": "0.20",
+   "datum": "2026-12-28",
+   "punkte": [
+    "Beim Dienste holen siehst du jetzt einen Ladebalken und die geschätzte Restzeit. Die App lernt aus deinen letzten Läufen, deshalb wird die Schätzung nach dem ersten Mal genauer.",
+    "Über dem Balken steht, ob die Verbindung gut, langsam oder unterbrochen ist.",
+    "Scheitert das Holen an der Verbindung, zeigt die App eine Fehlermeldung und keine halb geladenen Dienste mehr. Den technischen Bericht kannst du trotzdem über „Fehler melden“ schicken.",
+    "Tage, an denen nichts zu tun ist, sind jetzt zusammengeklappt. Darunter steht kurz, wie viele Tage geprüft wurden und an welchen alles passt.",
+    "Tage, die TAZE schon gesperrt hat, stehen jetzt ganz unten bei den älteren Diensten.",
+    "Jede Seite der Einführung hat jetzt ein Bild. Du findest sie über „Einführung ansehen“.",
+    "Hell oder dunkel richtet sich im Standard nach deinem Handy. In den Einstellungen steht das jetzt klar dabei."
+   ]
+  },
   {
    "nummer": 19,
    "name": "0.19",

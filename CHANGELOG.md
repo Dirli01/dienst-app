@@ -2,6 +2,19 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.20 (28.12.2026)
+
+- Beim Dienste holen siehst du jetzt einen Ladebalken und die geschätzte Restzeit. Die App lernt aus deinen letzten Läufen, deshalb wird die Schätzung nach dem ersten Mal genauer.
+- Über dem Balken steht, ob die Verbindung gut, langsam oder unterbrochen ist.
+- Scheitert das Holen an der Verbindung, zeigt die App eine Fehlermeldung und keine halb geladenen Dienste mehr. Den technischen Bericht kannst du trotzdem über „Fehler melden“ schicken.
+- Tage, an denen nichts zu tun ist, sind jetzt zusammengeklappt. Darunter steht kurz, wie viele Tage geprüft wurden und an welchen alles passt.
+- Tage, die TAZE schon gesperrt hat, stehen jetzt ganz unten bei den älteren Diensten.
+- Jede Seite der Einführung hat jetzt ein Bild. Du findest sie über „Einführung ansehen“.
+- Hell oder dunkel richtet sich im Standard nach deinem Handy. In den Einstellungen steht das jetzt klar dabei.
+
+Datei: [dienst-app-0.20.apk](dienst-app-0.20.apk), interne Nummer 20  
+SHA-256: `01fb5026fd80657a40143954fe54a8705e3091838e3c0c5ddb04a9c0d0848799`
+
 ## 0.19 (28.12.2026)
 
 - Die App kann jetzt fehlende Schichten in TAZE anlegen. Umkleide und Pause trägst du danach mit den nächsten Knöpfen ein.
