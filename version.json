@@ -1,10 +1,21 @@
 {
- "nummer": 20,
- "name": "0.20",
- "neu": "• Beim Dienste holen siehst du jetzt einen Ladebalken und die geschätzte Restzeit. Die App lernt aus deinen letzten Läufen, deshalb wird die Schätzung nach dem ersten Mal genauer.\n• Über dem Balken steht, ob die Verbindung gut, langsam oder unterbrochen ist.\n• Scheitert das Holen an der Verbindung, zeigt die App eine Fehlermeldung und keine halb geladenen Dienste mehr. Den technischen Bericht kannst du trotzdem über „Fehler melden“ schicken.\n• Tage, an denen nichts zu tun ist, sind jetzt zusammengeklappt. Darunter steht kurz, wie viele Tage geprüft wurden und an welchen alles passt.\n• Tage, die TAZE schon gesperrt hat, stehen jetzt ganz unten bei den älteren Diensten.\n• Jede Seite der Einführung hat jetzt ein Bild. Du findest sie über „Einführung ansehen“.\n• Hell oder dunkel richtet sich im Standard nach deinem Handy. In den Einstellungen steht das jetzt klar dabei.",
- "datei": "dienst-app-0.20.apk",
- "sha256": "01fb5026fd80657a40143954fe54a8705e3091838e3c0c5ddb04a9c0d0848799",
+ "nummer": 21,
+ "name": "0.21",
+ "neu": "• Die App sieht jetzt aus wie die Einstellungen auf einem aktuellen Samsung-Handy: runde Karten, blaue Schalter und klare Überschriften, in Hell und in Dunkel. Auch das App-Symbol ist neu.\n• In den Einstellungen siehst du jetzt groß, ob deine Zugangsdaten eingegeben sind, fehlen oder bei Geocon oder TAZE nicht funktionieren.\n• „Webseiten ausblenden“ blendet das Fenster beim Dienste holen jetzt ganz aus. Die App arbeitet im Hintergrund weiter.\n• Beim Rollen bleiben Überschrift und Zurück-Pfeil stehen.",
+ "datei": "dienst-app-0.21.apk",
+ "sha256": "d1db3db22ae31bfc4bf5c77ab1238b285559c4857cc770f6e37c48913fa472f4",
  "verlauf": [
+  {
+   "nummer": 21,
+   "name": "0.21",
+   "datum": "2026-12-28",
+   "punkte": [
+    "Die App sieht jetzt aus wie die Einstellungen auf einem aktuellen Samsung-Handy: runde Karten, blaue Schalter und klare Überschriften, in Hell und in Dunkel. Auch das App-Symbol ist neu.",
+    "In den Einstellungen siehst du jetzt groß, ob deine Zugangsdaten eingegeben sind, fehlen oder bei Geocon oder TAZE nicht funktionieren.",
+    "„Webseiten ausblenden“ blendet das Fenster beim Dienste holen jetzt ganz aus. Die App arbeitet im Hintergrund weiter.",
+    "Beim Rollen bleiben Überschrift und Zurück-Pfeil stehen."
+   ]
+  },
   {
    "nummer": 20,
    "name": "0.20",

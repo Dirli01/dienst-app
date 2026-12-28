@@ -2,6 +2,16 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.21 (28.12.2026)
+
+- Die App sieht jetzt aus wie die Einstellungen auf einem aktuellen Samsung-Handy: runde Karten, blaue Schalter und klare Überschriften, in Hell und in Dunkel. Auch das App-Symbol ist neu.
+- In den Einstellungen siehst du jetzt groß, ob deine Zugangsdaten eingegeben sind, fehlen oder bei Geocon oder TAZE nicht funktionieren.
+- „Webseiten ausblenden“ blendet das Fenster beim Dienste holen jetzt ganz aus. Die App arbeitet im Hintergrund weiter.
+- Beim Rollen bleiben Überschrift und Zurück-Pfeil stehen.
+
+Datei: [dienst-app-0.21.apk](dienst-app-0.21.apk), interne Nummer 21  
+SHA-256: `d1db3db22ae31bfc4bf5c77ab1238b285559c4857cc770f6e37c48913fa472f4`
+
 ## 0.20 (28.12.2026)
 
 - Beim Dienste holen siehst du jetzt einen Ladebalken und die geschätzte Restzeit. Die App lernt aus deinen letzten Läufen, deshalb wird die Schätzung nach dem ersten Mal genauer.

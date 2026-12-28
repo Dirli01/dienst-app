@@ -2,7 +2,7 @@
 
 Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
 
-**Aktuelle Version: 0.20** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.20.apk)
+**Aktuelle Version: 0.21** vom 28.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.21.apk)
 
 Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
@@ -52,7 +52,7 @@ Du brauchst ein Handy mit Android 8 oder neuer.
 
 Ein Dienst wird 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Diese Wartezeit kannst du unter „Einstellungen“, „Erweiterte Einstellungen“ zwischen 0 und 336 Stunden frei eintippen. Unter 12 Stunden liegen Einsätze in TAZE vielleicht noch nicht vor. Ab 144 Stunden können Tage schon gesperrt sein, bevor die App sie auswertet. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
 
-Unter „Einstellungen“ kannst du außerdem deine Zugangsdaten ändern, das Design fest auf hell oder dunkel stellen (im Standard richtet es sich nach dem Handy) und die Webseiten von Geocon und TAZE während des Laufs ausblenden.
+Unter „Einstellungen“ kannst du außerdem deine Zugangsdaten ändern, das Design fest auf hell oder dunkel stellen (im Standard richtet es sich nach dem Handy) und das Fenster mit den Webseiten von Geocon und TAZE während des Laufs ganz ausblenden. Die App arbeitet dann im Hintergrund weiter.
 
 ## Datenschutz und Sicherheit
 
