@@ -1,10 +1,20 @@
 {
- "nummer": 28,
- "name": "0.28",
- "neu": "• Überstunden in Geocon: Die App brach ab, weil sie den Prozentwert nicht richtig lesen konnte, obwohl dort 100 % stand. Sie erkennt das Feld jetzt besser. Klappt es trotzdem nicht, trägt sie weiterhin nichts ein und zeigt dir, was sie gelesen hat.\n• Neue Versionen findet die App nach dem Veröffentlichen schneller, meist innerhalb einer Minute.\n• Nach einem Update stimmt die geschätzte Restzeit am Anfang besser.",
- "datei": "dienst-app-0.28.apk",
- "sha256": "e3d8cce6deb8824a7831e1ab8b81004c62a57e7a0bc608707ed793e06a12cc22",
+ "nummer": 29,
+ "name": "0.29",
+ "neu": "• Überstunden in Geocon: Die Ursache für den Abbruch ist gefunden. Geocon schreibt den Prozentwert als „100:00 %“, das versteht die App jetzt.\n• Stehen die Überstunden in Geocon, aber die Einsatznummer fehlt, sagt dir die App das jetzt klar und deutlich. Eine zweite Zeile legt sie nie an.\n• Klappt ein Schritt in Geocon nicht, steht im technischen Bericht genauer, was die App dort gesehen hat.",
+ "datei": "dienst-app-0.29.apk",
+ "sha256": "346ec9e79fb76b8093697e48ffc3785fa198b3b7eb7cbe5838a0fcef7ca53eae",
  "verlauf": [
+  {
+   "nummer": 29,
+   "name": "0.29",
+   "datum": "2026-12-29",
+   "punkte": [
+    "Überstunden in Geocon: Die Ursache für den Abbruch ist gefunden. Geocon schreibt den Prozentwert als „100:00 %“, das versteht die App jetzt.",
+    "Stehen die Überstunden in Geocon, aber die Einsatznummer fehlt, sagt dir die App das jetzt klar und deutlich. Eine zweite Zeile legt sie nie an.",
+    "Klappt ein Schritt in Geocon nicht, steht im technischen Bericht genauer, was die App dort gesehen hat."
+   ]
+  },
   {
    "nummer": 28,
    "name": "0.28",

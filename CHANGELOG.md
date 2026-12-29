@@ -2,6 +2,15 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.29 (29.12.2026)
+
+- Überstunden in Geocon: Die Ursache für den Abbruch ist gefunden. Geocon schreibt den Prozentwert als „100:00 %“, das versteht die App jetzt.
+- Stehen die Überstunden in Geocon, aber die Einsatznummer fehlt, sagt dir die App das jetzt klar und deutlich. Eine zweite Zeile legt sie nie an.
+- Klappt ein Schritt in Geocon nicht, steht im technischen Bericht genauer, was die App dort gesehen hat.
+
+Datei: [dienst-app-0.29.apk](dienst-app-0.29.apk), interne Nummer 29  
+SHA-256: `346ec9e79fb76b8093697e48ffc3785fa198b3b7eb7cbe5838a0fcef7ca53eae`
+
 ## 0.28 (29.12.2026)
 
 - Überstunden in Geocon: Die App brach ab, weil sie den Prozentwert nicht richtig lesen konnte, obwohl dort 100 % stand. Sie erkennt das Feld jetzt besser. Klappt es trotzdem nicht, trägt sie weiterhin nichts ein und zeigt dir, was sie gelesen hat.
