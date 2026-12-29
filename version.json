@@ -1,10 +1,21 @@
 {
- "nummer": 26,
- "name": "0.26",
- "neu": "• TAZE geht beim zweiten Lauf deutlich schneller: Die App fragt alle Tage auf einmal ab und öffnet nur noch neue und geänderte Tage. Kommt später ein Einsatz dazu, merkt sie das und liest den Tag neu.\n• Das entlastet auch TAZE, weil die App viel weniger Seiten lädt. Beim ersten Lauf nach jedem Update öffnet sie zur Sicherheit noch einmal alle Tage.",
- "datei": "dienst-app-0.26.apk",
- "sha256": "c85861f110f26b52a2108b412b2370207f2267dbf6222f5cdd938543fca50bcf",
+ "nummer": 27,
+ "name": "0.27",
+ "neu": "• Ein Knopf pro Tag: Fehlen in TAZE Schicht, Umkleide und Pause, bestätigst du einmal, und die App trägt alles nacheinander ein. Klappt ein Schritt nicht, hört sie auf und sagt dir, was schon in TAZE steht und was noch fehlt.\n• Während ein Tag eingetragen wird, kannst du weitere Tage bestätigen. Sie warten in einer Warteschlange und kommen nacheinander dran. Du kannst sie wieder herausnehmen. Bei einer Störung hält die Warteschlange an.\n• Der Ladebalken und das Fenster mit den Webseiten stehen beim Eintragen jetzt direkt unter dem Tag, der gerade dran ist. Dort findest du auch den Knopf zum Abbrechen.\n• Die geschätzte Restzeit passt besser, wenn viele Tage schon geprüft sind.",
+ "datei": "dienst-app-0.27.apk",
+ "sha256": "9b987810af789b35e45e7ef1473da79b062a67b456ec0dca41e8a660c74a1529",
  "verlauf": [
+  {
+   "nummer": 27,
+   "name": "0.27",
+   "datum": "2026-12-29",
+   "punkte": [
+    "Ein Knopf pro Tag: Fehlen in TAZE Schicht, Umkleide und Pause, bestätigst du einmal, und die App trägt alles nacheinander ein. Klappt ein Schritt nicht, hört sie auf und sagt dir, was schon in TAZE steht und was noch fehlt.",
+    "Während ein Tag eingetragen wird, kannst du weitere Tage bestätigen. Sie warten in einer Warteschlange und kommen nacheinander dran. Du kannst sie wieder herausnehmen. Bei einer Störung hält die Warteschlange an.",
+    "Der Ladebalken und das Fenster mit den Webseiten stehen beim Eintragen jetzt direkt unter dem Tag, der gerade dran ist. Dort findest du auch den Knopf zum Abbrechen.",
+    "Die geschätzte Restzeit passt besser, wenn viele Tage schon geprüft sind."
+   ]
+  },
   {
    "nummer": 26,
    "name": "0.26",

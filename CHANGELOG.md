@@ -2,6 +2,16 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.27 (29.12.2026)
+
+- Ein Knopf pro Tag: Fehlen in TAZE Schicht, Umkleide und Pause, bestätigst du einmal, und die App trägt alles nacheinander ein. Klappt ein Schritt nicht, hört sie auf und sagt dir, was schon in TAZE steht und was noch fehlt.
+- Während ein Tag eingetragen wird, kannst du weitere Tage bestätigen. Sie warten in einer Warteschlange und kommen nacheinander dran. Du kannst sie wieder herausnehmen. Bei einer Störung hält die Warteschlange an.
+- Der Ladebalken und das Fenster mit den Webseiten stehen beim Eintragen jetzt direkt unter dem Tag, der gerade dran ist. Dort findest du auch den Knopf zum Abbrechen.
+- Die geschätzte Restzeit passt besser, wenn viele Tage schon geprüft sind.
+
+Datei: [dienst-app-0.27.apk](dienst-app-0.27.apk), interne Nummer 27  
+SHA-256: `9b987810af789b35e45e7ef1473da79b062a67b456ec0dca41e8a660c74a1529`
+
 ## 0.26 (28.12.2026)
 
 - TAZE geht beim zweiten Lauf deutlich schneller: Die App fragt alle Tage auf einmal ab und öffnet nur noch neue und geänderte Tage. Kommt später ein Einsatz dazu, merkt sie das und liest den Tag neu.
