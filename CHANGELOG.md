@@ -2,6 +2,16 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.30 (29.12.2026)
+
+- Neu: Automatisch speichern. Schaltest du es in den Einstellungen ein, trägt die App nach „Dienste holen“ ohne Nachfrage ein, was sicher ist: Umkleide, Pause und fehlende Schichten in TAZE und Überstunden in Geocon. Zuerst ist es für alle aus.
+- Ist etwas unklar, fragt dich die App weiterhin. Nach einer Störung hört sie auf und versucht denselben Tag nicht noch einmal von allein.
+- Über der Liste steht danach, was automatisch gespeichert wurde.
+- In Geocon wartet die App beim Schließen eines Tages jetzt etwas länger, bevor sie noch einmal auf „Close“ drückt.
+
+Datei: [dienst-app-0.30.apk](dienst-app-0.30.apk), interne Nummer 30  
+SHA-256: `eb1af0cad910d65bfe9966002c995ba8d710e81f9a77a9a8217f1eeca0e0b29b`
+
 ## 0.29 (29.12.2026)
 
 - Überstunden in Geocon: Die Ursache für den Abbruch ist gefunden. Geocon schreibt den Prozentwert als „100:00 %“, das versteht die App jetzt.

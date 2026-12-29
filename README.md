@@ -2,7 +2,7 @@
 
 Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
 
-**Aktuelle Version: 0.29** vom 29.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.29.apk)
+**Aktuelle Version: 0.30** vom 29.12.2026 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.30.apk)
 
 Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
@@ -13,9 +13,11 @@ Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 | Umkleidezeit in TAZE | ja | ja, nach deiner Bestätigung |
 | Schichtende in TAZE, wenn ein Einsatz länger ging | ja | ja, zusammen mit der Umkleidezeit |
 | Pause in TAZE | ja | ja, nach deiner Bestätigung und erst nach der Umkleidezeit |
-| Fehlende Schicht in TAZE | ja | ja, nach deiner Bestätigung, noch nicht an einem echten Dienst getestet |
+| Fehlende Schicht in TAZE | ja | ja, nach deiner Bestätigung |
 | Früherer Schichtbeginn in TAZE | ja | nein, bitte selbst eintragen |
-| Überstunden mit Einsatznummer in Geocon | ja | ja, nach deiner Bestätigung, noch nicht an einem echten Dienst getestet. Nach Mitternacht, bei REF und bei mehreren Diensten am Tag bitte selbst eintragen |
+| Überstunden mit Einsatznummer in Geocon | ja | ja, nach deiner Bestätigung. Nach Mitternacht, bei REF und bei mehreren Diensten am Tag bitte selbst eintragen |
+
+Mit „Automatisch speichern“ in den Einstellungen trägt die App nach „Dienste holen“ ohne Nachfrage ein, was sicher ist. Der Schalter ist zuerst aus. Bei Unklarheiten fragt sie weiterhin, nach einer Störung hört sie auf und versucht denselben Tag nicht noch einmal von allein.
 
 Außerdem:
 
@@ -30,7 +32,7 @@ Außerdem:
 
 - Nie die Bearbeitung einer Schicht in TAZE abschließen und nichts löschen. Beides ist in der App fest gesperrt.
 
-Die App ist ein Prototyp. Umkleidezeiten hat sie mit Version 0.15 am 28.12.2026 zum ersten Mal an einem echten Dienst gespeichert, eine Pause mit Version 0.18 am selben Tag. Fehlende Schichten, Überstunden in Geocon, ein geändertes Schichtende und Zeiten nach Mitternacht hat sie bisher nur an nachgebauten Seiten gespeichert. Prüfe deine Zeiten immer selbst.
+Die App ist ein Prototyp. Umkleide, Pause, fehlende Schicht und Überstunden hat sie bis zum 29.12.2026 jeweils mindestens einmal an echten Diensten gespeichert. Ein geändertes Schichtende, Zeiten nach Mitternacht und das automatische Speichern liefen bisher nur an nachgebauten Seiten. Prüfe deine Zeiten immer selbst.
 
 ## Installieren
 
@@ -48,7 +50,7 @@ Du brauchst ein Handy mit Android 8 oder neuer.
 1. Tippe auf „Einstellungen“, dann auf „Zugangsdaten“ und gib deine Daten für Geocon und TAZE ein.
 2. Tippe auf „Dienste holen“ und lass die App offen, bis die Liste erscheint. Das dauert ein paar Minuten.
 3. Schau dir jeden Tag an.
-4. Fehlt nur die Umkleide, tippe auf „Umkleide in TAZE speichern …“. Die App zeigt dir alte und neue Zeiten und speichert erst, wenn du zustimmst.
+4. Fehlt etwas, tippe auf „Alles in TAZE eintragen …“ oder „Überstunden in Geocon speichern …“. Die App zeigt dir alte und neue Zeiten und speichert erst, wenn du zustimmst.
 
 Ein Dienst wird 24 Stunden nach Dienstende ausgewertet, weil Einsätze in TAZE verspätet erscheinen. Diese Wartezeit kannst du unter „Einstellungen“, „Erweiterte Einstellungen“ zwischen 0 und 336 Stunden frei eintippen. Dort lassen sich auch der Rückblick (3 bis 14 Tage, mehr hilft wegen der Sperre in TAZE nicht) und die Geduld mit langsamen Webseiten (normal, doppelt, dreifach) ändern. Ändere diese Werte nur, wenn du dich auskennst. Unter 12 Stunden liegen Einsätze in TAZE vielleicht noch nicht vor. Ab 144 Stunden können Tage schon gesperrt sein, bevor die App sie auswertet. Öffne die App am besten einmal pro Woche. TAZE sperrt Tage nach etwa zwei Wochen.
 
@@ -59,7 +61,7 @@ Unter „Einstellungen“ kannst du außerdem deine Zugangsdaten ändern, das De
 - Deine Zugangsdaten bleiben verschlüsselt auf deinem Handy. Die App benutzt sie nur zum Anmelden bei TAZE und Geocon.
 - Deine Dienste und Zeiten bleiben auf dem Handy. Für Updates ruft die App dieses Repository auf.
 - Meldungen gehen nur ab, wenn du sie sendest. Sie laufen über Cloudflare und werden in einem privaten GitHub-Repository gespeichert. Dienste, Uhrzeiten und Zugangsdaten hängt die App dabei nicht an.
-- Ein Schreibschutz sperrt Änderungen an TAZE und Geocon. Er öffnet sich nur für den einen Eintrag, den du bestätigt hast.
+- Ein Schreibschutz sperrt Änderungen an TAZE und Geocon. Er öffnet sich nur für den einen Eintrag, den du bestätigt hast oder den die App mit „Automatisch speichern“ gerade einträgt.
 - Nach dem Speichern lädt die App den Tag neu und prüft, ob alles stimmt.
 - Berichte verschickst du nur selbst. Du siehst sie vorher vollständig.
 - Vor jedem Update prüft die App die Prüfsumme der Datei. Android nimmt nur Updates an, die mit demselben Schlüssel signiert sind.

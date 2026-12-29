@@ -1,10 +1,21 @@
 {
- "nummer": 29,
- "name": "0.29",
- "neu": "• Überstunden in Geocon: Die Ursache für den Abbruch ist gefunden. Geocon schreibt den Prozentwert als „100:00 %“, das versteht die App jetzt.\n• Stehen die Überstunden in Geocon, aber die Einsatznummer fehlt, sagt dir die App das jetzt klar und deutlich. Eine zweite Zeile legt sie nie an.\n• Klappt ein Schritt in Geocon nicht, steht im technischen Bericht genauer, was die App dort gesehen hat.",
- "datei": "dienst-app-0.29.apk",
- "sha256": "346ec9e79fb76b8093697e48ffc3785fa198b3b7eb7cbe5838a0fcef7ca53eae",
+ "nummer": 30,
+ "name": "0.30",
+ "neu": "• Neu: Automatisch speichern. Schaltest du es in den Einstellungen ein, trägt die App nach „Dienste holen“ ohne Nachfrage ein, was sicher ist: Umkleide, Pause und fehlende Schichten in TAZE und Überstunden in Geocon. Zuerst ist es für alle aus.\n• Ist etwas unklar, fragt dich die App weiterhin. Nach einer Störung hört sie auf und versucht denselben Tag nicht noch einmal von allein.\n• Über der Liste steht danach, was automatisch gespeichert wurde.\n• In Geocon wartet die App beim Schließen eines Tages jetzt etwas länger, bevor sie noch einmal auf „Close“ drückt.",
+ "datei": "dienst-app-0.30.apk",
+ "sha256": "eb1af0cad910d65bfe9966002c995ba8d710e81f9a77a9a8217f1eeca0e0b29b",
  "verlauf": [
+  {
+   "nummer": 30,
+   "name": "0.30",
+   "datum": "2026-12-29",
+   "punkte": [
+    "Neu: Automatisch speichern. Schaltest du es in den Einstellungen ein, trägt die App nach „Dienste holen“ ohne Nachfrage ein, was sicher ist: Umkleide, Pause und fehlende Schichten in TAZE und Überstunden in Geocon. Zuerst ist es für alle aus.",
+    "Ist etwas unklar, fragt dich die App weiterhin. Nach einer Störung hört sie auf und versucht denselben Tag nicht noch einmal von allein.",
+    "Über der Liste steht danach, was automatisch gespeichert wurde.",
+    "In Geocon wartet die App beim Schließen eines Tages jetzt etwas länger, bevor sie noch einmal auf „Close“ drückt."
+   ]
+  },
   {
    "nummer": 29,
    "name": "0.29",
