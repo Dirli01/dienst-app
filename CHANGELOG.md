@@ -2,6 +2,16 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.31 (29.12.2026)
+
+- Beim Eintragen meldete die App manchmal eine schlechte Verbindung, obwohl alles gut lief. Jetzt zählt nur noch, wenn wirklich eine Antwort ausbleibt.
+- Im technischen Bericht und bei „Fehler melden“ stehen jetzt deine Einstellungen, zum Beispiel Wartezeit und Rückblick. Zugangsdaten und Benutzername kommen nicht hinein.
+- Der Bericht zeigt bei jedem Eintrag, ob er automatisch, aus der Warteschlange oder einzeln gespeichert wurde.
+- In der Einführung ist klarer beschrieben, dass deine Zugangsdaten auf dem Handy bleiben.
+
+Datei: [dienst-app-0.31.apk](dienst-app-0.31.apk), interne Nummer 31  
+SHA-256: `65147e13351a0e2502c2460c11429b54b41a81327f8bf7e4f2d37934a986f446`
+
 ## 0.30 (29.12.2026)
 
 - Neu: Automatisch speichern. Schaltest du es in den Einstellungen ein, trägt die App nach „Dienste holen“ ohne Nachfrage ein, was sicher ist: Umkleide, Pause und fehlende Schichten in TAZE und Überstunden in Geocon. Zuerst ist es für alle aus.
@@ -228,7 +238,7 @@ SHA-256: `fff9b0d6fd589615062d0c88f6518c7ada8088aa62fac47cf3c12dd6b54a2b0c`
 
 ## 0.7 (27.12.2026)
 
-- Bei Vorschlägen und Fehlern steht jetzt dabei, wohin damit: per WhatsApp an Dirli.
+- Bei Vorschlägen und Fehlern steht jetzt dabei, wohin damit: per WhatsApp.
 
 Datei: [dienst-app-0.7.apk](dienst-app-0.7.apk), interne Nummer 7  
 SHA-256: `193514d2110ac8f3320cc4732a749c1b0098ea9cbae154799ac5ffecb6abb86a`

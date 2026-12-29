@@ -1,10 +1,21 @@
 {
- "nummer": 30,
- "name": "0.30",
- "neu": "• Neu: Automatisch speichern. Schaltest du es in den Einstellungen ein, trägt die App nach „Dienste holen“ ohne Nachfrage ein, was sicher ist: Umkleide, Pause und fehlende Schichten in TAZE und Überstunden in Geocon. Zuerst ist es für alle aus.\n• Ist etwas unklar, fragt dich die App weiterhin. Nach einer Störung hört sie auf und versucht denselben Tag nicht noch einmal von allein.\n• Über der Liste steht danach, was automatisch gespeichert wurde.\n• In Geocon wartet die App beim Schließen eines Tages jetzt etwas länger, bevor sie noch einmal auf „Close“ drückt.",
- "datei": "dienst-app-0.30.apk",
- "sha256": "eb1af0cad910d65bfe9966002c995ba8d710e81f9a77a9a8217f1eeca0e0b29b",
+ "nummer": 31,
+ "name": "0.31",
+ "neu": "• Beim Eintragen meldete die App manchmal eine schlechte Verbindung, obwohl alles gut lief. Jetzt zählt nur noch, wenn wirklich eine Antwort ausbleibt.\n• Im technischen Bericht und bei „Fehler melden“ stehen jetzt deine Einstellungen, zum Beispiel Wartezeit und Rückblick. Zugangsdaten und Benutzername kommen nicht hinein.\n• Der Bericht zeigt bei jedem Eintrag, ob er automatisch, aus der Warteschlange oder einzeln gespeichert wurde.\n• In der Einführung ist klarer beschrieben, dass deine Zugangsdaten auf dem Handy bleiben.",
+ "datei": "dienst-app-0.31.apk",
+ "sha256": "65147e13351a0e2502c2460c11429b54b41a81327f8bf7e4f2d37934a986f446",
  "verlauf": [
+  {
+   "nummer": 31,
+   "name": "0.31",
+   "datum": "2026-12-29",
+   "punkte": [
+    "Beim Eintragen meldete die App manchmal eine schlechte Verbindung, obwohl alles gut lief. Jetzt zählt nur noch, wenn wirklich eine Antwort ausbleibt.",
+    "Im technischen Bericht und bei „Fehler melden“ stehen jetzt deine Einstellungen, zum Beispiel Wartezeit und Rückblick. Zugangsdaten und Benutzername kommen nicht hinein.",
+    "Der Bericht zeigt bei jedem Eintrag, ob er automatisch, aus der Warteschlange oder einzeln gespeichert wurde.",
+    "In der Einführung ist klarer beschrieben, dass deine Zugangsdaten auf dem Handy bleiben."
+   ]
+  },
   {
    "nummer": 30,
    "name": "0.30",
@@ -246,7 +257,7 @@
    "name": "0.7",
    "datum": "2026-12-27",
    "punkte": [
-    "Bei Vorschlägen und Fehlern steht jetzt dabei, wohin damit: per WhatsApp an Dirli."
+    "Bei Vorschlägen und Fehlern steht jetzt dabei, wohin damit: per WhatsApp."
    ]
   },
   {
