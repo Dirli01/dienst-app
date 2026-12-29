@@ -2,6 +2,15 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.28 (29.12.2026)
+
+- Überstunden in Geocon: Die App brach ab, weil sie den Prozentwert nicht richtig lesen konnte, obwohl dort 100 % stand. Sie erkennt das Feld jetzt besser. Klappt es trotzdem nicht, trägt sie weiterhin nichts ein und zeigt dir, was sie gelesen hat.
+- Neue Versionen findet die App nach dem Veröffentlichen schneller, meist innerhalb einer Minute.
+- Nach einem Update stimmt die geschätzte Restzeit am Anfang besser.
+
+Datei: [dienst-app-0.28.apk](dienst-app-0.28.apk), interne Nummer 28  
+SHA-256: `e3d8cce6deb8824a7831e1ab8b81004c62a57e7a0bc608707ed793e06a12cc22`
+
 ## 0.27 (29.12.2026)
 
 - Ein Knopf pro Tag: Fehlen in TAZE Schicht, Umkleide und Pause, bestätigst du einmal, und die App trägt alles nacheinander ein. Klappt ein Schritt nicht, hört sie auf und sagt dir, was schon in TAZE steht und was noch fehlt.

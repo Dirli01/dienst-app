@@ -1,10 +1,20 @@
 {
- "nummer": 27,
- "name": "0.27",
- "neu": "• Ein Knopf pro Tag: Fehlen in TAZE Schicht, Umkleide und Pause, bestätigst du einmal, und die App trägt alles nacheinander ein. Klappt ein Schritt nicht, hört sie auf und sagt dir, was schon in TAZE steht und was noch fehlt.\n• Während ein Tag eingetragen wird, kannst du weitere Tage bestätigen. Sie warten in einer Warteschlange und kommen nacheinander dran. Du kannst sie wieder herausnehmen. Bei einer Störung hält die Warteschlange an.\n• Der Ladebalken und das Fenster mit den Webseiten stehen beim Eintragen jetzt direkt unter dem Tag, der gerade dran ist. Dort findest du auch den Knopf zum Abbrechen.\n• Die geschätzte Restzeit passt besser, wenn viele Tage schon geprüft sind.",
- "datei": "dienst-app-0.27.apk",
- "sha256": "9b987810af789b35e45e7ef1473da79b062a67b456ec0dca41e8a660c74a1529",
+ "nummer": 28,
+ "name": "0.28",
+ "neu": "• Überstunden in Geocon: Die App brach ab, weil sie den Prozentwert nicht richtig lesen konnte, obwohl dort 100 % stand. Sie erkennt das Feld jetzt besser. Klappt es trotzdem nicht, trägt sie weiterhin nichts ein und zeigt dir, was sie gelesen hat.\n• Neue Versionen findet die App nach dem Veröffentlichen schneller, meist innerhalb einer Minute.\n• Nach einem Update stimmt die geschätzte Restzeit am Anfang besser.",
+ "datei": "dienst-app-0.28.apk",
+ "sha256": "e3d8cce6deb8824a7831e1ab8b81004c62a57e7a0bc608707ed793e06a12cc22",
  "verlauf": [
+  {
+   "nummer": 28,
+   "name": "0.28",
+   "datum": "2026-12-29",
+   "punkte": [
+    "Überstunden in Geocon: Die App brach ab, weil sie den Prozentwert nicht richtig lesen konnte, obwohl dort 100 % stand. Sie erkennt das Feld jetzt besser. Klappt es trotzdem nicht, trägt sie weiterhin nichts ein und zeigt dir, was sie gelesen hat.",
+    "Neue Versionen findet die App nach dem Veröffentlichen schneller, meist innerhalb einer Minute.",
+    "Nach einem Update stimmt die geschätzte Restzeit am Anfang besser."
+   ]
+  },
   {
    "nummer": 27,
    "name": "0.27",
