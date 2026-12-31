@@ -1,10 +1,18 @@
 {
- "nummer": 33,
- "name": "0.32.001",
+ "nummer": 34,
+ "name": "0.32.002",
  "neu": "• Kleines Sicherheitsupdate.",
- "datei": "dienst-app-0.32.001.apk",
- "sha256": "34d3c132e258cecd1d1799b1e1f74a4e0697c75efe749d1b5d28dca94bd06367",
+ "datei": "dienst-app-0.32.002.apk",
+ "sha256": "b4301786e82fbaf1910809556d3b1fccc9cb0d1ce7aae26d77f12a91be9db1c6",
  "verlauf": [
+  {
+   "nummer": 34,
+   "name": "0.32.002",
+   "datum": "2026-12-31",
+   "punkte": [
+    "Kleines Sicherheitsupdate."
+   ]
+  },
   {
    "nummer": 33,
    "name": "0.32.001",

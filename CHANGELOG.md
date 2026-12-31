@@ -2,6 +2,13 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.32.002 (31.12.2026)
+
+- Kleines Sicherheitsupdate.
+
+Datei: [dienst-app-0.32.002.apk](dienst-app-0.32.002.apk), interne Nummer 34  
+SHA-256: `b4301786e82fbaf1910809556d3b1fccc9cb0d1ce7aae26d77f12a91be9db1c6`
+
 ## 0.32.001 (31.12.2026)
 
 - Kleines Sicherheitsupdate.
