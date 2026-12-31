@@ -1,10 +1,18 @@
 {
- "nummer": 32,
- "name": "0.32.000",
- "neu": "• Fehlt an einem Tag etwas in Geocon und in TAZE, reicht jetzt ein Klick. Du bestätigst einmal, dann trägt die App zuerst die Überstunden in Geocon ein und macht danach von allein in TAZE weiter.\n• Neu bei „Automatisch speichern“: Unter „Erweiterte Einstellungen“ gibt es die Seite „Automatisierung“. Dort wählst du, ob die App in Geocon und TAZE, nur in TAZE oder nur in Geocon von allein speichert.\n• Willst du Überstunden lieber immer selbst prüfen, schalte dort „Überstunden einzeln bestätigen“ ein. Dann bestätigst du Geocon und TAZE an solchen Tagen getrennt.\n• Klappt Geocon nicht, trägt die App in TAZE nichts ein und sagt dir das. Danach kannst du beide auch einzeln eintragen.\n• Auf der Startseite steht jetzt, wenn „Automatisch speichern“ Pause macht, weil deine Wartezeit unter 12 Stunden liegt.\n• Der technische Bericht zeigt genauer, warum Geocon die Notiz mit der Einsatznummer zweimal sendet.",
- "datei": "dienst-app-0.32.000.apk",
- "sha256": "dfcc7e63a7ff2c22b05cba2be763855ca3e51874f9fe5d77bc7e8e6b7ca901a5",
+ "nummer": 33,
+ "name": "0.32.001",
+ "neu": "• Kleines Sicherheitsupdate.",
+ "datei": "dienst-app-0.32.001.apk",
+ "sha256": "34d3c132e258cecd1d1799b1e1f74a4e0697c75efe749d1b5d28dca94bd06367",
  "verlauf": [
+  {
+   "nummer": 33,
+   "name": "0.32.001",
+   "datum": "2026-12-31",
+   "punkte": [
+    "Kleines Sicherheitsupdate."
+   ]
+  },
   {
    "nummer": 32,
    "name": "0.32.000",

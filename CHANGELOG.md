@@ -2,6 +2,13 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.32.001 (31.12.2026)
+
+- Kleines Sicherheitsupdate.
+
+Datei: [dienst-app-0.32.001.apk](dienst-app-0.32.001.apk), interne Nummer 33  
+SHA-256: `34d3c132e258cecd1d1799b1e1f74a4e0697c75efe749d1b5d28dca94bd06367`
+
 ## 0.32.000 (31.12.2026)
 
 - Fehlt an einem Tag etwas in Geocon und in TAZE, reicht jetzt ein Klick. Du bestätigst einmal, dann trägt die App zuerst die Überstunden in Geocon ein und macht danach von allein in TAZE weiter.
