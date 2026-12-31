@@ -1,13 +1,13 @@
 {
  "nummer": 32,
- "name": "0.32",
+ "name": "0.32.000",
  "neu": "• Fehlt an einem Tag etwas in Geocon und in TAZE, reicht jetzt ein Klick. Du bestätigst einmal, dann trägt die App zuerst die Überstunden in Geocon ein und macht danach von allein in TAZE weiter.\n• Neu bei „Automatisch speichern“: Unter „Erweiterte Einstellungen“ gibt es die Seite „Automatisierung“. Dort wählst du, ob die App in Geocon und TAZE, nur in TAZE oder nur in Geocon von allein speichert.\n• Willst du Überstunden lieber immer selbst prüfen, schalte dort „Überstunden einzeln bestätigen“ ein. Dann bestätigst du Geocon und TAZE an solchen Tagen getrennt.\n• Klappt Geocon nicht, trägt die App in TAZE nichts ein und sagt dir das. Danach kannst du beide auch einzeln eintragen.\n• Auf der Startseite steht jetzt, wenn „Automatisch speichern“ Pause macht, weil deine Wartezeit unter 12 Stunden liegt.\n• Der technische Bericht zeigt genauer, warum Geocon die Notiz mit der Einsatznummer zweimal sendet.",
- "datei": "dienst-app-0.32.apk",
+ "datei": "dienst-app-0.32.000.apk",
  "sha256": "dfcc7e63a7ff2c22b05cba2be763855ca3e51874f9fe5d77bc7e8e6b7ca901a5",
  "verlauf": [
   {
    "nummer": 32,
-   "name": "0.32",
+   "name": "0.32.000",
    "datum": "2026-12-31",
    "punkte": [
     "Fehlt an einem Tag etwas in Geocon und in TAZE, reicht jetzt ein Klick. Du bestätigst einmal, dann trägt die App zuerst die Überstunden in Geocon ein und macht danach von allein in TAZE weiter.",
@@ -20,7 +20,7 @@
   },
   {
    "nummer": 31,
-   "name": "0.31",
+   "name": "0.31.000",
    "datum": "2026-12-29",
    "punkte": [
     "Beim Eintragen meldete die App manchmal eine schlechte Verbindung, obwohl alles gut lief. Jetzt zählt nur noch, wenn wirklich eine Antwort ausbleibt.",
@@ -31,7 +31,7 @@
   },
   {
    "nummer": 30,
-   "name": "0.30",
+   "name": "0.30.000",
    "datum": "2026-12-29",
    "punkte": [
     "Neu: Automatisch speichern. Schaltest du es in den Einstellungen ein, trägt die App nach „Dienste holen“ ohne Nachfrage ein, was sicher ist: Umkleide, Pause und fehlende Schichten in TAZE und Überstunden in Geocon. Zuerst ist es für alle aus.",
@@ -42,7 +42,7 @@
   },
   {
    "nummer": 29,
-   "name": "0.29",
+   "name": "0.29.000",
    "datum": "2026-12-29",
    "punkte": [
     "Überstunden in Geocon: Die Ursache für den Abbruch ist gefunden. Geocon schreibt den Prozentwert als „100:00 %“, das versteht die App jetzt.",
@@ -52,7 +52,7 @@
   },
   {
    "nummer": 28,
-   "name": "0.28",
+   "name": "0.28.000",
    "datum": "2026-12-29",
    "punkte": [
     "Überstunden in Geocon: Die App brach ab, weil sie den Prozentwert nicht richtig lesen konnte, obwohl dort 100 % stand. Sie erkennt das Feld jetzt besser. Klappt es trotzdem nicht, trägt sie weiterhin nichts ein und zeigt dir, was sie gelesen hat.",
@@ -62,7 +62,7 @@
   },
   {
    "nummer": 27,
-   "name": "0.27",
+   "name": "0.27.000",
    "datum": "2026-12-29",
    "punkte": [
     "Ein Knopf pro Tag: Fehlen in TAZE Schicht, Umkleide und Pause, bestätigst du einmal, und die App trägt alles nacheinander ein. Klappt ein Schritt nicht, hört sie auf und sagt dir, was schon in TAZE steht und was noch fehlt.",
@@ -73,7 +73,7 @@
   },
   {
    "nummer": 26,
-   "name": "0.26",
+   "name": "0.26.000",
    "datum": "2026-12-28",
    "punkte": [
     "TAZE geht beim zweiten Lauf deutlich schneller: Die App fragt alle Tage auf einmal ab und öffnet nur noch neue und geänderte Tage. Kommt später ein Einsatz dazu, merkt sie das und liest den Tag neu.",
@@ -82,7 +82,7 @@
   },
   {
    "nummer": 24,
-   "name": "0.24",
+   "name": "0.24.000",
    "datum": "2026-12-28",
    "punkte": [
     "Wichtiger Fehler behoben: War TAZE sehr langsam, meldete die App vorhandene Schichten als fehlend und wollte sie neu anlegen. Bitte lege mit einer älteren Version keine Schichten an.",
@@ -93,7 +93,7 @@
   },
   {
    "nummer": 23,
-   "name": "0.23",
+   "name": "0.23.000",
    "datum": "2026-12-28",
    "punkte": [
     "Fehler behoben: Manchmal brach Geocon beim Zurückblättern in den Vormonat ab, und es gab keinen Probelauf. Die App wartet jetzt, bis der Monat vollständig geladen ist.",
@@ -102,7 +102,7 @@
   },
   {
    "nummer": 22,
-   "name": "0.22",
+   "name": "0.22.000",
    "datum": "2026-12-28",
    "punkte": [
     "„Erweiterte Einstellungen“ ist jetzt ein eigener Bereich für Leute, die sich auskennen. In der Übersicht steht nur noch der Name.",
@@ -113,7 +113,7 @@
   },
   {
    "nummer": 21,
-   "name": "0.21",
+   "name": "0.21.000",
    "datum": "2026-12-28",
    "punkte": [
     "Die App sieht jetzt aus wie die Einstellungen auf einem aktuellen Samsung-Handy: runde Karten, blaue Schalter und klare Überschriften, in Hell und in Dunkel. Auch das App-Symbol ist neu.",
@@ -124,7 +124,7 @@
   },
   {
    "nummer": 20,
-   "name": "0.20",
+   "name": "0.20.000",
    "datum": "2026-12-28",
    "punkte": [
     "Beim Dienste holen siehst du jetzt einen Ladebalken und die geschätzte Restzeit. Die App lernt aus deinen letzten Läufen, deshalb wird die Schätzung nach dem ersten Mal genauer.",
@@ -138,7 +138,7 @@
   },
   {
    "nummer": 19,
-   "name": "0.19",
+   "name": "0.19.000",
    "datum": "2026-12-28",
    "punkte": [
     "Die App kann jetzt fehlende Schichten in TAZE anlegen. Umkleide und Pause trägst du danach mit den nächsten Knöpfen ein.",
@@ -149,7 +149,7 @@
   },
   {
    "nummer": 18,
-   "name": "0.18",
+   "name": "0.18.000",
    "datum": "2026-12-28",
    "punkte": [
     "Fehlte an einem Diensttag die ganze Schicht in TAZE, konnte die App den Tag nicht laden und hörte dort auf. Jetzt erkennt sie den leeren Tag und zeigt dir die fehlende Schicht an.",
@@ -158,7 +158,7 @@
   },
   {
    "nummer": 17,
-   "name": "0.17",
+   "name": "0.17.000",
    "datum": "2026-12-28",
    "punkte": [
     "Die App kann jetzt auch Pausen in TAZE speichern. Trag zuerst die Umkleide ein, dann erscheint der Knopf für die Pause. Gespeichert wird erst, wenn du zustimmst. Stehen an einem Tag zwei Schichten, trägst du die Pause selbst ein.",
@@ -170,7 +170,7 @@
   },
   {
    "nummer": 16,
-   "name": "0.16",
+   "name": "0.16.000",
    "datum": "2026-12-28",
    "punkte": [
     "Einstellungen, Meldungen, Neuerungen und Einführung füllen jetzt den ganzen Bildschirm. Mit dem Pfeil oben oder der Zurück-Geste kommst du wieder eine Seite zurück.",
@@ -187,7 +187,7 @@
   },
   {
    "nummer": 15,
-   "name": "0.15",
+   "name": "0.15.000",
    "datum": "2026-12-28",
    "punkte": [
     "Die Liste ist übersichtlicher: Oben unter „Zu bearbeiten“ stehen aufgeklappt die Tage, an denen etwas nicht stimmt. Alle anderen stehen zugeklappt darunter, auch solche, für die es noch zu früh ist. Tippe auf einen Tag, um ihn auf- oder zuzuklappen.",
@@ -202,7 +202,7 @@
   },
   {
    "nummer": 14,
-   "name": "0.14",
+   "name": "0.14.000",
    "datum": "2026-12-27",
    "punkte": [
     "Die App kann jetzt Umkleidezeiten in TAZE speichern. Ging ein Einsatz länger, passt sie auch das Schichtende an. Sie zeigt dir vorher alles und speichert erst, wenn du zustimmst. In Geocon speichert sie nichts.",
@@ -214,15 +214,15 @@
   },
   {
    "nummer": 13,
-   "name": "0.13",
+   "name": "0.13.000",
    "datum": "2026-12-27",
    "punkte": [
-    "Fehler aus 0.12 behoben: Die App vergleicht deine Überstunden wieder mit denen, die schon in Geocon stehen, statt dich jeden Tag selbst nachsehen zu lassen."
+    "Fehler aus 0.12.000 behoben: Die App vergleicht deine Überstunden wieder mit denen, die schon in Geocon stehen, statt dich jeden Tag selbst nachsehen zu lassen."
    ]
   },
   {
    "nummer": 12,
-   "name": "0.12",
+   "name": "0.12.000",
    "datum": "2026-12-27",
    "punkte": [
     "Die App prüft jetzt, ob Geocon wirklich den richtigen Tag anzeigt, bevor sie damit rechnet.",
@@ -232,7 +232,7 @@
   },
   {
    "nummer": 11,
-   "name": "0.11",
+   "name": "0.11.000",
    "datum": "2026-12-27",
    "punkte": [
     "Beim Lesen von Tagen in Geocon sperrt die App jede Anfrage, die nach Ändern aussieht.",
@@ -241,7 +241,7 @@
   },
   {
    "nummer": 10,
-   "name": "0.10",
+   "name": "0.10.000",
    "datum": "2026-12-27",
    "punkte": [
     "Freie Tage melden nicht mehr fälschlich, dass die Uhrzeit unlesbar ist.",
@@ -250,7 +250,7 @@
   },
   {
    "nummer": 9,
-   "name": "0.9",
+   "name": "0.09.000",
    "datum": "2026-12-27",
    "punkte": [
     "Das Holen der Dienste geht schneller, weil die Pausen zwischen den TAZE-Tagen wegfallen."
@@ -258,7 +258,7 @@
   },
   {
    "nummer": 8,
-   "name": "0.8",
+   "name": "0.08.000",
    "datum": "2026-12-27",
    "punkte": [
     "Der Bericht enthält jetzt auch den Probelauf mit den Diensten und Uhrzeiten auffälliger Tage. Einsatznummern stehen nicht darin.",
@@ -267,7 +267,7 @@
   },
   {
    "nummer": 7,
-   "name": "0.7",
+   "name": "0.07.000",
    "datum": "2026-12-27",
    "punkte": [
     "Bei Vorschlägen und Fehlern steht jetzt dabei, wohin damit: per WhatsApp."
@@ -275,7 +275,7 @@
   },
   {
    "nummer": 6,
-   "name": "0.6",
+   "name": "0.06.000",
    "datum": "2026-12-27",
    "punkte": [
     "Ganz unten kannst du jetzt Vorschläge machen und Fehler melden.",
@@ -285,7 +285,7 @@
   },
   {
    "nummer": 5,
-   "name": "0.5",
+   "name": "0.05.000",
    "datum": "2026-12-27",
    "punkte": [
     "Vor jedem Update siehst du, was sich ändert.",
@@ -294,7 +294,7 @@
   },
   {
    "nummer": 4,
-   "name": "0.4",
+   "name": "0.04.000",
    "datum": "2026-12-27",
    "punkte": [
     "Probelauf: Die App zeigt für jeden Dienst, was sie bei Umkleide, Pause, Überstunden und fehlenden Schichten eintragen würde.",
@@ -304,7 +304,7 @@
   },
   {
    "nummer": 3,
-   "name": "0.3",
+   "name": "0.03.000",
    "datum": "2026-12-27",
    "punkte": [
     "Die App findet neue Versionen selbst."
@@ -312,7 +312,7 @@
   },
   {
    "nummer": 2,
-   "name": "0.2",
+   "name": "0.02.000",
    "datum": "2026-12-27",
    "punkte": [
     "TAZE wird langsamer und nur an Diensttagen abgefragt, damit die Seiten zuverlässiger laden."
@@ -320,7 +320,7 @@
   },
   {
    "nummer": 1,
-   "name": "0.1",
+   "name": "0.01.000",
    "datum": "2026-12-27",
    "punkte": [
     "Erste Version: Die App zeigt deine Dienste aus Geocon und TAZE."
