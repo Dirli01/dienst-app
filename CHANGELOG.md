@@ -2,6 +2,18 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.32 (31.12.2026)
+
+- Fehlt an einem Tag etwas in Geocon und in TAZE, reicht jetzt ein Klick. Du bestätigst einmal, dann trägt die App zuerst die Überstunden in Geocon ein und macht danach von allein in TAZE weiter.
+- Neu bei „Automatisch speichern“: Unter „Erweiterte Einstellungen“ gibt es die Seite „Automatisierung“. Dort wählst du, ob die App in Geocon und TAZE, nur in TAZE oder nur in Geocon von allein speichert.
+- Willst du Überstunden lieber immer selbst prüfen, schalte dort „Überstunden einzeln bestätigen“ ein. Dann bestätigst du Geocon und TAZE an solchen Tagen getrennt.
+- Klappt Geocon nicht, trägt die App in TAZE nichts ein und sagt dir das. Danach kannst du beide auch einzeln eintragen.
+- Auf der Startseite steht jetzt, wenn „Automatisch speichern“ Pause macht, weil deine Wartezeit unter 12 Stunden liegt.
+- Der technische Bericht zeigt genauer, warum Geocon die Notiz mit der Einsatznummer zweimal sendet.
+
+Datei: [dienst-app-0.32.apk](dienst-app-0.32.apk), interne Nummer 32  
+SHA-256: `dfcc7e63a7ff2c22b05cba2be763855ca3e51874f9fe5d77bc7e8e6b7ca901a5`
+
 ## 0.31 (29.12.2026)
 
 - Beim Eintragen meldete die App manchmal eine schlechte Verbindung, obwohl alles gut lief. Jetzt zählt nur noch, wenn wirklich eine Antwort ausbleibt.
