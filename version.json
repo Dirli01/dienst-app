@@ -1,10 +1,22 @@
 {
- "nummer": 34,
- "name": "0.32.002",
- "neu": "• Kleines Sicherheitsupdate.",
- "datei": "dienst-app-0.32.002.apk",
- "sha256": "b4301786e82fbaf1910809556d3b1fccc9cb0d1ce7aae26d77f12a91be9db1c6",
+ "nummer": 35,
+ "name": "0.33.000",
+ "neu": "• Die App achtet bei Überstunden jetzt auf die Wache: Es gilt die Wache, die in Geocon an deinem Dienst steht. Steht beim Eintragen oben eine andere, stellt die App sie um. Nach dem Speichern prüft sie die Wache am Dienst noch einmal.\n• Passt etwas nicht oder kann die App die Wache nicht sicher lesen, trägt sie die Überstunden nicht ein und sagt dir, was du tun kannst.\n• Bei Diensten in Indersdorf, Dachau und Altomünster prüft die App zusätzlich, ob die Wache am Dienst zum Dienstkürzel passt. Steht dort eine falsche, sagt sie dir, welche richtig wäre.\n• Ist an einem Tag alles fertig, steht dort jetzt „Alles erledigt: gespeichert und geprüft“ oder „Alles vollständig“. Weicht etwas von den Regeln ab oder konnte die App die Wache nicht prüfen, steht das auch da. Musst du noch etwas tun, steht es dabei.\n• Kleine Verbesserungen beim Anmelden und beim Aktualisieren der App.",
+ "datei": "dienst-app-0.33.000.apk",
+ "sha256": "ef812d523e7393791cf60e6deda147fcdc6c2b62773d937435e695d80837d872",
  "verlauf": [
+  {
+   "nummer": 35,
+   "name": "0.33.000",
+   "datum": "2027-01-01",
+   "punkte": [
+    "Die App achtet bei Überstunden jetzt auf die Wache: Es gilt die Wache, die in Geocon an deinem Dienst steht. Steht beim Eintragen oben eine andere, stellt die App sie um. Nach dem Speichern prüft sie die Wache am Dienst noch einmal.",
+    "Passt etwas nicht oder kann die App die Wache nicht sicher lesen, trägt sie die Überstunden nicht ein und sagt dir, was du tun kannst.",
+    "Bei Diensten in Indersdorf, Dachau und Altomünster prüft die App zusätzlich, ob die Wache am Dienst zum Dienstkürzel passt. Steht dort eine falsche, sagt sie dir, welche richtig wäre.",
+    "Ist an einem Tag alles fertig, steht dort jetzt „Alles erledigt: gespeichert und geprüft“ oder „Alles vollständig“. Weicht etwas von den Regeln ab oder konnte die App die Wache nicht prüfen, steht das auch da. Musst du noch etwas tun, steht es dabei.",
+    "Kleine Verbesserungen beim Anmelden und beim Aktualisieren der App."
+   ]
+  },
   {
    "nummer": 34,
    "name": "0.32.002",

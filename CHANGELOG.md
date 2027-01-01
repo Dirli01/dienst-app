@@ -2,6 +2,17 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.33.000 (01.01.2027)
+
+- Die App achtet bei Überstunden jetzt auf die Wache: Es gilt die Wache, die in Geocon an deinem Dienst steht. Steht beim Eintragen oben eine andere, stellt die App sie um. Nach dem Speichern prüft sie die Wache am Dienst noch einmal.
+- Passt etwas nicht oder kann die App die Wache nicht sicher lesen, trägt sie die Überstunden nicht ein und sagt dir, was du tun kannst.
+- Bei Diensten in Indersdorf, Dachau und Altomünster prüft die App zusätzlich, ob die Wache am Dienst zum Dienstkürzel passt. Steht dort eine falsche, sagt sie dir, welche richtig wäre.
+- Ist an einem Tag alles fertig, steht dort jetzt „Alles erledigt: gespeichert und geprüft“ oder „Alles vollständig“. Weicht etwas von den Regeln ab oder konnte die App die Wache nicht prüfen, steht das auch da. Musst du noch etwas tun, steht es dabei.
+- Kleine Verbesserungen beim Anmelden und beim Aktualisieren der App.
+
+Datei: [dienst-app-0.33.000.apk](dienst-app-0.33.000.apk), interne Nummer 35  
+SHA-256: `ef812d523e7393791cf60e6deda147fcdc6c2b62773d937435e695d80837d872`
+
 ## 0.32.002 (31.12.2026)
 
 - Kleines Sicherheitsupdate.
