@@ -2,6 +2,14 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.35.004 (02.01.2027)
+
+- Wie lang die Pause in TAZE ist, hängt nur noch von deiner geplanten Schicht ab. Überstunden ändern daran nichts.
+- Die App kennt jetzt auch Volksfest-Dienste und trägt dort Zeiten und Überstunden wie bei jedem RTW-Dienst ein. Überstunden nach Mitternacht trägst du in Geocon selbst ein, die App zeigt sie dir an. Bei REF steht dabei, was du selbst einträgst. Dazu eine kleine Verbesserung bei der Sicherheit.
+
+Datei: [dienst-app-0.35.004.apk](dienst-app-0.35.004.apk), interne Nummer 42  
+SHA-256: `c3b3b18e9fd1e76ac973df3ccc3e36b4b6ef629f9ceac50aa24851f11c040ade`
+
 ## 0.35.003 (02.01.2027)
 
 - Stehen in Geocon zwei Dienste am selben Tag und fehlt die Schicht in TAZE, fragt dich die App vor dem Anlegen. Auch bei Überschneidungen mit dem Tag davor oder danach fragt sie jetzt zuerst. Dazu kleine Verbesserungen bei der Sicherheit.
@@ -34,7 +42,7 @@ SHA-256: `ea44aaff5ba10dc23d2d8942a8855eb99830a93be1d9a43bdd8acd05764929a8`
 
 ## 0.34.000 (02.01.2027)
 
-- Die Pause in TAZE richtet sich jetzt nach der Länge deiner Schicht, ohne Umkleide gerechnet: bis 6 Stunden keine, darüber 30 Minuten, ab 9 Stunden 45 Minuten und ab 12 Stunden 60 Minuten. Überstunden zählen zur Schicht dazu.
+- Die Pause in TAZE richtet sich jetzt nach der Länge deiner Schicht, ohne Umkleide gerechnet: bis 6 Stunden keine, darüber 30 Minuten, ab 9 Stunden 45 Minuten und ab 12 Stunden 60 Minuten. Seit 0.35.004 zählen Überstunden dabei nicht mit.
 - Passt die Pause auf RTW und NEF nicht am Stück zwischen deine Einsätze, teilt die App sie in Blöcke ab 15 Minuten auf. Geteilte Pausen bestätigst du immer selbst, auch wenn du „Automatisch speichern“ eingeschaltet hast. Auf dem KTW bleibt die Pause am Stück an der gewohnten Stelle.
 - Steht in TAZE schon eine zu kurze Pause, lässt die App sie stehen und sagt dir, wie viele Minuten du noch ergänzen musst.
 - Beim Haken „Probelauf mitschicken“ steht jetzt dabei, dass auch die Wachen mitgeschickt werden.
