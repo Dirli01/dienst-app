@@ -1,10 +1,19 @@
 {
- "nummer": 39,
- "name": "0.35.001",
- "neu": "• Passen Geocon und TAZE an einem Tag nicht zusammen, sagt dir die App das jetzt. Dazu kleine Verbesserungen bei der Sicherheit.",
- "datei": "dienst-app-0.35.001.apk",
- "sha256": "4c27779dc95135549fb88e09b86455073f41302ffba8c08e771c72c29c4f4ca2",
+ "nummer": 40,
+ "name": "0.35.002",
+ "neu": "• Änderst du deinen Benutzernamen, beginnt die App mit einer leeren Liste. Dazu kleine Verbesserungen bei der Sicherheit.\n• Hast du die App auf diesem Handy schon einmal mit einem anderen Konto benutzt? Dann tippe nach dem Update einmal auf „Alles löschen“. Du findest es unter „Einstellungen“, „Zugangsdaten“. Danach gibst du deine Zugangsdaten neu ein.",
+ "datei": "dienst-app-0.35.002.apk",
+ "sha256": "469783597931290694c96f9b4ca04cc5eb80af8b8ded4fcf07b26977b550d4ed",
  "verlauf": [
+  {
+   "nummer": 40,
+   "name": "0.35.002",
+   "datum": "2027-01-02",
+   "punkte": [
+    "Änderst du deinen Benutzernamen, beginnt die App mit einer leeren Liste. Dazu kleine Verbesserungen bei der Sicherheit.",
+    "Hast du die App auf diesem Handy schon einmal mit einem anderen Konto benutzt? Dann tippe nach dem Update einmal auf „Alles löschen“. Du findest es unter „Einstellungen“, „Zugangsdaten“. Danach gibst du deine Zugangsdaten neu ein."
+   ]
+  },
   {
    "nummer": 39,
    "name": "0.35.001",

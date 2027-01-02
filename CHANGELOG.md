@@ -2,6 +2,14 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.35.002 (02.01.2027)
+
+- Änderst du deinen Benutzernamen, beginnt die App mit einer leeren Liste. Dazu kleine Verbesserungen bei der Sicherheit.
+- Hast du die App auf diesem Handy schon einmal mit einem anderen Konto benutzt? Dann tippe nach dem Update einmal auf „Alles löschen“. Du findest es unter „Einstellungen“, „Zugangsdaten“. Danach gibst du deine Zugangsdaten neu ein.
+
+Datei: [dienst-app-0.35.002.apk](dienst-app-0.35.002.apk), interne Nummer 40  
+SHA-256: `469783597931290694c96f9b4ca04cc5eb80af8b8ded4fcf07b26977b550d4ed`
+
 ## 0.35.001 (02.01.2027)
 
 - Passen Geocon und TAZE an einem Tag nicht zusammen, sagt dir die App das jetzt. Dazu kleine Verbesserungen bei der Sicherheit.
