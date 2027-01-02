@@ -1,10 +1,19 @@
 {
- "nummer": 37,
- "name": "0.34.000",
- "neu": "• Die Pause in TAZE richtet sich jetzt nach der Länge deiner Schicht, ohne Umkleide gerechnet: bis 6 Stunden keine, darüber 30 Minuten, ab 9 Stunden 45 Minuten und ab 12 Stunden 60 Minuten. Überstunden zählen zur Schicht dazu.\n• Passt die Pause auf RTW und NEF nicht am Stück zwischen deine Einsätze, teilt die App sie in Blöcke ab 15 Minuten auf. Geteilte Pausen bestätigst du immer selbst, auch wenn du „Automatisch speichern“ eingeschaltet hast. Auf dem KTW bleibt die Pause am Stück an der gewohnten Stelle.\n• Steht in TAZE schon eine zu kurze Pause, lässt die App sie stehen und sagt dir, wie viele Minuten du noch ergänzen musst.\n• Beim Haken „Probelauf mitschicken“ steht jetzt dabei, dass auch die Wachen mitgeschickt werden.",
- "datei": "dienst-app-0.34.000.apk",
- "sha256": "ff5d70a2cdbd9f19d703f0ad8646dfc4afabc57bd56e7f869481ace3d37383c0",
+ "nummer": 38,
+ "name": "0.35.000",
+ "neu": "• Neu in den Einstellungen: dein Kreisverband. Wähl dort KV Dachau oder KV Fürstenfeldbruck. Für Dienste an Wachen des anderen Kreisverbands trägt die App dann nichts ein. TAZE kannst du dort ignorieren, um Überstunden kümmerst du dich selbst.\n• Kleine Verbesserungen bei der Sicherheit.",
+ "datei": "dienst-app-0.35.000.apk",
+ "sha256": "ea44aaff5ba10dc23d2d8942a8855eb99830a93be1d9a43bdd8acd05764929a8",
  "verlauf": [
+  {
+   "nummer": 38,
+   "name": "0.35.000",
+   "datum": "2027-01-02",
+   "punkte": [
+    "Neu in den Einstellungen: dein Kreisverband. Wähl dort KV Dachau oder KV Fürstenfeldbruck. Für Dienste an Wachen des anderen Kreisverbands trägt die App dann nichts ein. TAZE kannst du dort ignorieren, um Überstunden kümmerst du dich selbst.",
+    "Kleine Verbesserungen bei der Sicherheit."
+   ]
+  },
   {
    "nummer": 37,
    "name": "0.34.000",
