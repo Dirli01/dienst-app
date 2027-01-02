@@ -2,6 +2,16 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.34.000 (02.01.2027)
+
+- Die Pause in TAZE richtet sich jetzt nach der Länge deiner Schicht, ohne Umkleide gerechnet: bis 6 Stunden keine, darüber 30 Minuten, ab 9 Stunden 45 Minuten und ab 12 Stunden 60 Minuten. Überstunden zählen zur Schicht dazu.
+- Passt die Pause auf RTW und NEF nicht am Stück zwischen deine Einsätze, teilt die App sie in Blöcke ab 15 Minuten auf. Geteilte Pausen bestätigst du immer selbst, auch wenn du „Automatisch speichern“ eingeschaltet hast. Auf dem KTW bleibt die Pause am Stück an der gewohnten Stelle.
+- Steht in TAZE schon eine zu kurze Pause, lässt die App sie stehen und sagt dir, wie viele Minuten du noch ergänzen musst.
+- Beim Haken „Probelauf mitschicken“ steht jetzt dabei, dass auch die Wachen mitgeschickt werden.
+
+Datei: [dienst-app-0.34.000.apk](dienst-app-0.34.000.apk), interne Nummer 37  
+SHA-256: `ff5d70a2cdbd9f19d703f0ad8646dfc4afabc57bd56e7f869481ace3d37383c0`
+
 ## 0.33.001 (02.01.2027)
 
 - Vor und nach dem Speichern steht jetzt dabei, auf welche Wache die App deine Überstunden einträgt. Dazu kleine Verbesserungen bei der Sicherheit.

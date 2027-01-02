@@ -1,10 +1,21 @@
 {
- "nummer": 36,
- "name": "0.33.001",
- "neu": "• Vor und nach dem Speichern steht jetzt dabei, auf welche Wache die App deine Überstunden einträgt. Dazu kleine Verbesserungen bei der Sicherheit.",
- "datei": "dienst-app-0.33.001.apk",
- "sha256": "ca7afd94e5a2435d0ab9e3496df7ca37078193481ee1e8d298b5cc08f85cbcaf",
+ "nummer": 37,
+ "name": "0.34.000",
+ "neu": "• Die Pause in TAZE richtet sich jetzt nach der Länge deiner Schicht, ohne Umkleide gerechnet: bis 6 Stunden keine, darüber 30 Minuten, ab 9 Stunden 45 Minuten und ab 12 Stunden 60 Minuten. Überstunden zählen zur Schicht dazu.\n• Passt die Pause auf RTW und NEF nicht am Stück zwischen deine Einsätze, teilt die App sie in Blöcke ab 15 Minuten auf. Geteilte Pausen bestätigst du immer selbst, auch wenn du „Automatisch speichern“ eingeschaltet hast. Auf dem KTW bleibt die Pause am Stück an der gewohnten Stelle.\n• Steht in TAZE schon eine zu kurze Pause, lässt die App sie stehen und sagt dir, wie viele Minuten du noch ergänzen musst.\n• Beim Haken „Probelauf mitschicken“ steht jetzt dabei, dass auch die Wachen mitgeschickt werden.",
+ "datei": "dienst-app-0.34.000.apk",
+ "sha256": "ff5d70a2cdbd9f19d703f0ad8646dfc4afabc57bd56e7f869481ace3d37383c0",
  "verlauf": [
+  {
+   "nummer": 37,
+   "name": "0.34.000",
+   "datum": "2027-01-02",
+   "punkte": [
+    "Die Pause in TAZE richtet sich jetzt nach der Länge deiner Schicht, ohne Umkleide gerechnet: bis 6 Stunden keine, darüber 30 Minuten, ab 9 Stunden 45 Minuten und ab 12 Stunden 60 Minuten. Überstunden zählen zur Schicht dazu.",
+    "Passt die Pause auf RTW und NEF nicht am Stück zwischen deine Einsätze, teilt die App sie in Blöcke ab 15 Minuten auf. Geteilte Pausen bestätigst du immer selbst, auch wenn du „Automatisch speichern“ eingeschaltet hast. Auf dem KTW bleibt die Pause am Stück an der gewohnten Stelle.",
+    "Steht in TAZE schon eine zu kurze Pause, lässt die App sie stehen und sagt dir, wie viele Minuten du noch ergänzen musst.",
+    "Beim Haken „Probelauf mitschicken“ steht jetzt dabei, dass auch die Wachen mitgeschickt werden."
+   ]
+  },
   {
    "nummer": 36,
    "name": "0.33.001",
