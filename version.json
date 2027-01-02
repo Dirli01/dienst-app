@@ -1,17 +1,25 @@
 {
- "nummer": 40,
- "name": "0.35.002",
- "neu": "• Änderst du deinen Benutzernamen, beginnt die App mit einer leeren Liste. Dazu kleine Verbesserungen bei der Sicherheit.\n• Hast du die App auf diesem Handy schon einmal mit einem anderen Konto benutzt? Dann tippe nach dem Update einmal auf „Alles löschen“. Du findest es unter „Einstellungen“, „Zugangsdaten“. Danach gibst du deine Zugangsdaten neu ein.",
- "datei": "dienst-app-0.35.002.apk",
- "sha256": "469783597931290694c96f9b4ca04cc5eb80af8b8ded4fcf07b26977b550d4ed",
+ "nummer": 41,
+ "name": "0.35.003",
+ "neu": "• Stehen in Geocon zwei Dienste am selben Tag und fehlt die Schicht in TAZE, fragt dich die App vor dem Anlegen. Auch bei Überschneidungen mit dem Tag davor oder danach fragt sie jetzt zuerst. Dazu kleine Verbesserungen bei der Sicherheit.\n• Hast du die App auf diesem Handy schon einmal mit einem anderen Konto benutzt? Dann tippe nach dem Update einmal auf „Alles löschen“. Du findest es unter „Einstellungen“, „Zugangsdaten“. Danach gibst du deine Zugangsdaten neu ein.",
+ "datei": "dienst-app-0.35.003.apk",
+ "sha256": "79757574f715d6be280bedd992181b67584be7771cc72007413bee507fca11ba",
  "verlauf": [
+  {
+   "nummer": 41,
+   "name": "0.35.003",
+   "datum": "2027-01-02",
+   "punkte": [
+    "Stehen in Geocon zwei Dienste am selben Tag und fehlt die Schicht in TAZE, fragt dich die App vor dem Anlegen. Auch bei Überschneidungen mit dem Tag davor oder danach fragt sie jetzt zuerst. Dazu kleine Verbesserungen bei der Sicherheit.",
+    "Hast du die App auf diesem Handy schon einmal mit einem anderen Konto benutzt? Dann tippe nach dem Update einmal auf „Alles löschen“. Du findest es unter „Einstellungen“, „Zugangsdaten“. Danach gibst du deine Zugangsdaten neu ein."
+   ]
+  },
   {
    "nummer": 40,
    "name": "0.35.002",
    "datum": "2027-01-02",
    "punkte": [
-    "Änderst du deinen Benutzernamen, beginnt die App mit einer leeren Liste. Dazu kleine Verbesserungen bei der Sicherheit.",
-    "Hast du die App auf diesem Handy schon einmal mit einem anderen Konto benutzt? Dann tippe nach dem Update einmal auf „Alles löschen“. Du findest es unter „Einstellungen“, „Zugangsdaten“. Danach gibst du deine Zugangsdaten neu ein."
+    "Änderst du deinen Benutzernamen, beginnt die App mit einer leeren Liste. Dazu kleine Verbesserungen bei der Sicherheit."
    ]
   },
   {

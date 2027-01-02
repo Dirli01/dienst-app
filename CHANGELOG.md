@@ -2,10 +2,17 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.35.003 (02.01.2027)
+
+- Stehen in Geocon zwei Dienste am selben Tag und fehlt die Schicht in TAZE, fragt dich die App vor dem Anlegen. Auch bei Überschneidungen mit dem Tag davor oder danach fragt sie jetzt zuerst. Dazu kleine Verbesserungen bei der Sicherheit.
+- Hast du die App auf diesem Handy schon einmal mit einem anderen Konto benutzt? Dann tippe nach dem Update einmal auf „Alles löschen“. Du findest es unter „Einstellungen“, „Zugangsdaten“. Danach gibst du deine Zugangsdaten neu ein.
+
+Datei: [dienst-app-0.35.003.apk](dienst-app-0.35.003.apk), interne Nummer 41  
+SHA-256: `79757574f715d6be280bedd992181b67584be7771cc72007413bee507fca11ba`
+
 ## 0.35.002 (02.01.2027)
 
 - Änderst du deinen Benutzernamen, beginnt die App mit einer leeren Liste. Dazu kleine Verbesserungen bei der Sicherheit.
-- Hast du die App auf diesem Handy schon einmal mit einem anderen Konto benutzt? Dann tippe nach dem Update einmal auf „Alles löschen“. Du findest es unter „Einstellungen“, „Zugangsdaten“. Danach gibst du deine Zugangsdaten neu ein.
 
 Datei: [dienst-app-0.35.002.apk](dienst-app-0.35.002.apk), interne Nummer 40  
 SHA-256: `469783597931290694c96f9b4ca04cc5eb80af8b8ded4fcf07b26977b550d4ed`
