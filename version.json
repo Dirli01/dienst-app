@@ -1,10 +1,18 @@
 {
- "nummer": 35,
- "name": "0.33.000",
- "neu": "• Die App achtet bei Überstunden jetzt auf die Wache: Es gilt die Wache, die in Geocon an deinem Dienst steht. Steht beim Eintragen oben eine andere, stellt die App sie um. Nach dem Speichern prüft sie die Wache am Dienst noch einmal.\n• Passt etwas nicht oder kann die App die Wache nicht sicher lesen, trägt sie die Überstunden nicht ein und sagt dir, was du tun kannst.\n• Bei Diensten in Indersdorf, Dachau und Altomünster prüft die App zusätzlich, ob die Wache am Dienst zum Dienstkürzel passt. Steht dort eine falsche, sagt sie dir, welche richtig wäre.\n• Ist an einem Tag alles fertig, steht dort jetzt „Alles erledigt: gespeichert und geprüft“ oder „Alles vollständig“. Weicht etwas von den Regeln ab oder konnte die App die Wache nicht prüfen, steht das auch da. Musst du noch etwas tun, steht es dabei.\n• Kleine Verbesserungen beim Anmelden und beim Aktualisieren der App.",
- "datei": "dienst-app-0.33.000.apk",
- "sha256": "ef812d523e7393791cf60e6deda147fcdc6c2b62773d937435e695d80837d872",
+ "nummer": 36,
+ "name": "0.33.001",
+ "neu": "• Vor und nach dem Speichern steht jetzt dabei, auf welche Wache die App deine Überstunden einträgt. Dazu kleine Verbesserungen bei der Sicherheit.",
+ "datei": "dienst-app-0.33.001.apk",
+ "sha256": "ca7afd94e5a2435d0ab9e3496df7ca37078193481ee1e8d298b5cc08f85cbcaf",
  "verlauf": [
+  {
+   "nummer": 36,
+   "name": "0.33.001",
+   "datum": "2027-01-02",
+   "punkte": [
+    "Vor und nach dem Speichern steht jetzt dabei, auf welche Wache die App deine Überstunden einträgt. Dazu kleine Verbesserungen bei der Sicherheit."
+   ]
+  },
   {
    "nummer": 35,
    "name": "0.33.000",

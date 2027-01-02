@@ -2,6 +2,13 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.33.001 (02.01.2027)
+
+- Vor und nach dem Speichern steht jetzt dabei, auf welche Wache die App deine Überstunden einträgt. Dazu kleine Verbesserungen bei der Sicherheit.
+
+Datei: [dienst-app-0.33.001.apk](dienst-app-0.33.001.apk), interne Nummer 36  
+SHA-256: `ca7afd94e5a2435d0ab9e3496df7ca37078193481ee1e8d298b5cc08f85cbcaf`
+
 ## 0.33.000 (01.01.2027)
 
 - Die App achtet bei Überstunden jetzt auf die Wache: Es gilt die Wache, die in Geocon an deinem Dienst steht. Steht beim Eintragen oben eine andere, stellt die App sie um. Nach dem Speichern prüft sie die Wache am Dienst noch einmal.
