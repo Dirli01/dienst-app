@@ -2,6 +2,13 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.35.001 (02.01.2027)
+
+- Passen Geocon und TAZE an einem Tag nicht zusammen, sagt dir die App das jetzt. Dazu kleine Verbesserungen bei der Sicherheit.
+
+Datei: [dienst-app-0.35.001.apk](dienst-app-0.35.001.apk), interne Nummer 39  
+SHA-256: `4c27779dc95135549fb88e09b86455073f41302ffba8c08e771c72c29c4f4ca2`
+
 ## 0.35.000 (02.01.2027)
 
 - Neu in den Einstellungen: dein Kreisverband. Wähl dort KV Dachau oder KV Fürstenfeldbruck. Für Dienste an Wachen des anderen Kreisverbands trägt die App dann nichts ein. TAZE kannst du dort ignorieren, um Überstunden kümmerst du dich selbst.

@@ -1,10 +1,18 @@
 {
- "nummer": 38,
- "name": "0.35.000",
- "neu": "• Neu in den Einstellungen: dein Kreisverband. Wähl dort KV Dachau oder KV Fürstenfeldbruck. Für Dienste an Wachen des anderen Kreisverbands trägt die App dann nichts ein. TAZE kannst du dort ignorieren, um Überstunden kümmerst du dich selbst.\n• Kleine Verbesserungen bei der Sicherheit.",
- "datei": "dienst-app-0.35.000.apk",
- "sha256": "ea44aaff5ba10dc23d2d8942a8855eb99830a93be1d9a43bdd8acd05764929a8",
+ "nummer": 39,
+ "name": "0.35.001",
+ "neu": "• Passen Geocon und TAZE an einem Tag nicht zusammen, sagt dir die App das jetzt. Dazu kleine Verbesserungen bei der Sicherheit.",
+ "datei": "dienst-app-0.35.001.apk",
+ "sha256": "4c27779dc95135549fb88e09b86455073f41302ffba8c08e771c72c29c4f4ca2",
  "verlauf": [
+  {
+   "nummer": 39,
+   "name": "0.35.001",
+   "datum": "2027-01-02",
+   "punkte": [
+    "Passen Geocon und TAZE an einem Tag nicht zusammen, sagt dir die App das jetzt. Dazu kleine Verbesserungen bei der Sicherheit."
+   ]
+  },
   {
    "nummer": 38,
    "name": "0.35.000",
