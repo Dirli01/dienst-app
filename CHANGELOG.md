@@ -2,10 +2,20 @@
 
 Die neueste Version steht oben. Dieselben Neuerungen zeigt die App nach einem Update an.
 
+## 0.35.005 (02.01.2027)
+
+- Überstunden bei REF trägt die App jetzt auch in Geocon ein.
+- Überstunden, die um oder nach Mitternacht enden, trägt die App jetzt ebenfalls in Geocon ein, auch bei Volksfest-Diensten. Du bestätigst sie vorher immer in der App, auch wenn „Automatisch speichern“ an ist.
+- Ist die Pause in TAZE länger als nötig, ist das für die App in Ordnung.
+- Dazu kleine Verbesserungen bei der Sicherheit.
+
+Datei: [dienst-app-0.35.005.apk](dienst-app-0.35.005.apk), interne Nummer 43  
+SHA-256: `49043d6b7b4b280562b690c3b8f0792d11ef7d1c62d167e342ee1e8ea9daf6e1`
+
 ## 0.35.004 (02.01.2027)
 
 - Wie lang die Pause in TAZE ist, hängt nur noch von deiner geplanten Schicht ab. Überstunden ändern daran nichts.
-- Die App kennt jetzt auch Volksfest-Dienste und trägt dort Zeiten und Überstunden wie bei jedem RTW-Dienst ein. Überstunden nach Mitternacht trägst du in Geocon selbst ein, die App zeigt sie dir an. Bei REF steht dabei, was du selbst einträgst. Dazu eine kleine Verbesserung bei der Sicherheit.
+- Die App kennt jetzt auch Volksfest-Dienste und trägt dort Zeiten und Überstunden wie bei jedem RTW-Dienst ein. Überstunden nach Mitternacht zeigt sie dir an, eintragen musst du sie in dieser Version noch von Hand in Geocon. Bei REF steht dabei, was du dort von Hand einträgst. Dazu eine kleine Verbesserung bei der Sicherheit.
 
 Datei: [dienst-app-0.35.004.apk](dienst-app-0.35.004.apk), interne Nummer 42  
 SHA-256: `c3b3b18e9fd1e76ac973df3ccc3e36b4b6ef629f9ceac50aa24851f11c040ade`

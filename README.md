@@ -2,7 +2,7 @@
 
 Android-App für Kolleginnen und Kollegen im Rettungsdienst. Sie vergleicht den Dienstplan in **Geocon** mit den Schichten in **TAZE** und zeigt, was in TAZE oder Geocon noch fehlt.
 
-**Aktuelle Version: 0.35.004** vom 02.01.2027 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.35.004.apk)
+**Aktuelle Version: 0.35.005** vom 02.01.2027 · [App herunterladen](https://github.com/Dirli01/dienst-app/raw/main/dienst-app-0.35.005.apk)
 
 Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 
@@ -14,8 +14,8 @@ Alle Änderungen stehen in der [Änderungsliste](CHANGELOG.md).
 | Schichtende in TAZE, wenn ein Einsatz länger ging | ja | ja, zusammen mit der Umkleidezeit |
 | Pause in TAZE | ja | ja, nach deiner Bestätigung und erst nach der Umkleidezeit |
 | Fehlende Schicht in TAZE | ja | ja, nach deiner Bestätigung |
-| Früherer Schichtbeginn in TAZE | ja | nein, bitte selbst eintragen |
-| Überstunden mit Einsatznummer in Geocon | ja | ja, nach deiner Bestätigung. Nach Mitternacht, bei REF und bei mehreren Diensten am Tag bitte selbst eintragen |
+| Früherer Schichtbeginn in TAZE | ja | nein, bitte von Hand eintragen |
+| Überstunden mit Einsatznummer in Geocon | ja | ja, nach deiner Bestätigung. Enden sie um oder nach Mitternacht, bestätigst du sie immer selbst in der App. Bei mehreren Diensten am Tag bitte von Hand in Geocon eintragen |
 
 Mit „Automatisch speichern“ in den Einstellungen trägt die App nach „Dienste holen“ ohne Nachfrage ein, was sicher ist. Der Schalter ist zuerst aus. Bei Unklarheiten fragt sie weiterhin, nach einer Störung hört sie auf und versucht denselben Tag nicht noch einmal von allein.
 
